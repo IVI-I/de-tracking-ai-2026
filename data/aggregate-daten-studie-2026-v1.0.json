@@ -1,0 +1,3495 @@
+{
+  "study_id": "de-tracking-ai-2026",
+  "version": "1.0",
+  "published_date": "2026-12-05",
+  "author": "Matthias Huber",
+  "canonical_url": "https://flipworks.de/insights/tracking-consent-ai-studie-2026/",
+  "canonical_url_en": "https://flipworks.de/en/insights/tracking-consent-ai-study-2026/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citation_de": "Huber, M. (2026). Tracking, Consent, Mobile und KI-Crawler bei 972 in Deutschland aktiven Google-Ads-Werbetreibenden (Version 1.0). flipworks. https://flipworks.de/insights/tracking-consent-ai-studie-2026/",
+  "citation_en": "Huber, M. (2026). Tracking, consent, mobile UX, and AI crawlers on 972 Google Ads advertiser websites in Germany (Technical Report No. FW-TR-2026-01, Version 1.0). flipworks. https://doi.org/10.5281/zenodo.24899638",
+  "license_note": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · Attribution: Huber, M. (2026), flipworks.de/en/insights/tracking-consent-ai-study-2026/ (DE: flipworks.de/insights/tracking-consent-ai-studie-2026/)",
+  "sample_basis": {
+    "drawn_n": 1000,
+    "clean_n": 972,
+    "dropout_n": 28,
+    "dropout_pct": 2.8,
+    "segments": {
+      "ecommerce": 492,
+      "b2b": 480
+    }
+  },
+  "overall_kpis": {
+    "n": 972,
+    "sgtm_any": {
+      "k": 201,
+      "n": 972,
+      "pct": 20.7,
+      "ci_low": 18.3,
+      "ci_high": 23.3
+    },
+    "sgtm_ip_mismatch_all": {
+      "k": 140,
+      "n": 972,
+      "pct": 14.4,
+      "ci_low": 12.3,
+      "ci_high": 16.8
+    },
+    "sgtm_ip_mismatch_of_sgtm": {
+      "k": 140,
+      "n": 201,
+      "pct": 69.7,
+      "ci_low": 63.0,
+      "ci_high": 75.6
+    },
+    "sgtm_ip_mismatch_of_subdomain": {
+      "k": 140,
+      "n": 155,
+      "pct": 90.3,
+      "ci_low": 84.6,
+      "ci_high": 94.0
+    },
+    "sgtm_same_origin": {
+      "k": 46,
+      "n": 972,
+      "pct": 4.7,
+      "ci_low": 3.6,
+      "ci_high": 6.3
+    },
+    "gclid_survived": {
+      "k": 926,
+      "n": 972,
+      "pct": 95.3,
+      "ci_low": 93.7,
+      "ci_high": 96.4
+    },
+    "gclid_genuine_stripping": {
+      "k": 42,
+      "n": 972,
+      "pct": 4.3,
+      "ci_low": 3.2,
+      "ci_high": 5.8
+    },
+    "cmp_detected": {
+      "k": 844,
+      "n": 972,
+      "pct": 86.8,
+      "ci_low": 84.6,
+      "ci_high": 88.8
+    },
+    "first_layer_reject_missing_of_cmp": {
+      "k": 264,
+      "n": 844,
+      "pct": 31.3,
+      "ci_low": 28.2,
+      "ci_high": 34.5
+    },
+    "accept_clicked_of_cmp": {
+      "k": 713,
+      "n": 844,
+      "pct": 84.5,
+      "ci_low": 81.9,
+      "ci_high": 86.8
+    },
+    "reject_clicked_of_cmp": {
+      "k": 692,
+      "n": 844,
+      "pct": 82.0,
+      "ci_low": 79.3,
+      "ci_high": 84.4
+    },
+    "tier1_cold": {
+      "k": 325,
+      "n": 972,
+      "pct": 33.4,
+      "ci_low": 30.5,
+      "ci_high": 36.5
+    },
+    "tier2_denied_ping": {
+      "k": 288,
+      "n": 972,
+      "pct": 29.6,
+      "ci_low": 26.8,
+      "ci_high": 32.6
+    },
+    "tier3_loader_only": {
+      "k": 177,
+      "n": 972,
+      "pct": 18.2,
+      "ci_low": 15.9,
+      "ci_high": 20.8
+    },
+    "mobile_full_backdrop": {
+      "k": 451,
+      "n": 972,
+      "pct": 46.4,
+      "ci_low": 43.3,
+      "ci_high": 49.5
+    },
+    "mobile_h1_occluded": {
+      "k": 506,
+      "n": 972,
+      "pct": 52.1,
+      "ci_low": 48.9,
+      "ci_high": 55.2
+    },
+    "spa_gap_over_50pct_of_spa": {
+      "k": 36,
+      "n": 91,
+      "pct": 39.6,
+      "ci_low": 30.1,
+      "ci_high": 49.8
+    },
+    "llms_txt_total": {
+      "k": 354,
+      "n": 972,
+      "pct": 36.4,
+      "ci_low": 33.5,
+      "ci_high": 39.5
+    },
+    "llms_txt_shopify_default": {
+      "k": 119,
+      "n": 972,
+      "pct": 12.2,
+      "ci_low": 10.3,
+      "ci_high": 14.5
+    },
+    "llms_txt_custom": {
+      "k": 235,
+      "n": 972,
+      "pct": 24.2,
+      "ci_low": 21.6,
+      "ci_high": 27.0
+    },
+    "content_signal_any": {
+      "k": 43,
+      "n": 972,
+      "pct": 4.4,
+      "ci_low": 3.3,
+      "ci_high": 5.9
+    },
+    "content_signal_conflict_of_cs": {
+      "k": 25,
+      "n": 43,
+      "pct": 58.1,
+      "ci_low": 43.3,
+      "ci_high": 71.6
+    },
+    "gptbot_blocked": {
+      "k": 44,
+      "n": 972,
+      "pct": 4.5,
+      "ci_low": 3.4,
+      "ci_high": 6.0
+    },
+    "claudebot_blocked": {
+      "k": 45,
+      "n": 972,
+      "pct": 4.6,
+      "ci_low": 3.5,
+      "ci_high": 6.1
+    },
+    "oai_searchbot_blocked": {
+      "k": 5,
+      "n": 972,
+      "pct": 0.5,
+      "ci_low": 0.2,
+      "ci_high": 1.2
+    },
+    "median_tag_wildwuchs": 2
+  },
+  "compound_risk_distribution_5_core_flags": {
+    "flags": [
+      "tier1_cold_load",
+      "first_layer_reject_missing",
+      "sgtm_subdomain_ip_mismatch",
+      "gclid_genuine_redirect_loss",
+      "mobile_h1_occluded"
+    ],
+    "counts": {
+      "0": 197,
+      "1": 393,
+      "2": 277,
+      "3": 90,
+      "4": 15,
+      "5": 0
+    },
+    "at_least_1_k": 775,
+    "at_least_1_pct": 79.7,
+    "at_least_2_k": 382,
+    "at_least_2_pct": 39.3,
+    "without_mobile_h1_at_least_1_k": 563,
+    "without_mobile_h1_at_least_1_pct": 57.9,
+    "mobile_h1_only_k": 212
+  },
+  "selfcheck_distribution_5_dims": {
+    "flags": [
+      "sgtm_subdomain_ip_mismatch",
+      "tier1_cold_load",
+      "first_layer_reject_missing",
+      "tag_providers_ge_5",
+      "mobile_h1_occluded"
+    ],
+    "counts": {
+      "0": 187,
+      "1": 343,
+      "2": 258,
+      "3": 127,
+      "4": 50,
+      "5": 7
+    }
+  },
+  "pillar_spearman_matrix_n972": {
+    "basis_n": 972,
+    "note": "Berechnet auf Basis der 18 forensisch bestätigten Broken-Consent-Fälle (ohne die 11 verworfenen Fehlalarme).",
+    "pairs": {
+      "tracking_vs_consent": {
+        "rho": 0.018,
+        "p": 0.576,
+        "partial_rho": 0.018
+      },
+      "tracking_vs_mobile": {
+        "rho": 0.091,
+        "p": 0.0043,
+        "partial_rho": 0.091
+      },
+      "tracking_vs_ai": {
+        "rho": 0.036,
+        "p": 0.2573,
+        "partial_rho": 0.035
+      },
+      "consent_vs_mobile": {
+        "rho": -0.054,
+        "p": 0.0932,
+        "partial_rho": -0.054
+      },
+      "consent_vs_ai": {
+        "rho": 0.051,
+        "p": 0.1092,
+        "partial_rho": 0.052
+      },
+      "mobile_vs_ai": {
+        "rho": 0.011,
+        "p": 0.7434,
+        "partial_rho": 0.01
+      }
+    }
+  },
+  "by_segment": {
+    "ecommerce": {
+      "n": 492,
+      "sgtm_any": {
+        "k": 144,
+        "n": 492,
+        "pct": 29.3,
+        "ci_low": 25.4,
+        "ci_high": 33.4
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 104,
+        "n": 492,
+        "pct": 21.1,
+        "ci_low": 17.8,
+        "ci_high": 25.0
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 104,
+        "n": 144,
+        "pct": 72.2,
+        "ci_low": 64.4,
+        "ci_high": 78.9
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 104,
+        "n": 117,
+        "pct": 88.9,
+        "ci_low": 81.9,
+        "ci_high": 93.4
+      },
+      "sgtm_same_origin": {
+        "k": 27,
+        "n": 492,
+        "pct": 5.5,
+        "ci_low": 3.8,
+        "ci_high": 7.9
+      },
+      "gclid_survived": {
+        "k": 469,
+        "n": 492,
+        "pct": 95.3,
+        "ci_low": 93.1,
+        "ci_high": 96.9
+      },
+      "gclid_genuine_stripping": {
+        "k": 21,
+        "n": 492,
+        "pct": 4.3,
+        "ci_low": 2.8,
+        "ci_high": 6.4
+      },
+      "cmp_detected": {
+        "k": 445,
+        "n": 492,
+        "pct": 90.4,
+        "ci_low": 87.5,
+        "ci_high": 92.7
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 146,
+        "n": 445,
+        "pct": 32.8,
+        "ci_low": 28.6,
+        "ci_high": 37.3
+      },
+      "accept_clicked_of_cmp": {
+        "k": 379,
+        "n": 445,
+        "pct": 85.2,
+        "ci_low": 81.6,
+        "ci_high": 88.2
+      },
+      "reject_clicked_of_cmp": {
+        "k": 367,
+        "n": 445,
+        "pct": 82.5,
+        "ci_low": 78.7,
+        "ci_high": 85.7
+      },
+      "tier1_cold": {
+        "k": 194,
+        "n": 492,
+        "pct": 39.4,
+        "ci_low": 35.2,
+        "ci_high": 43.8
+      },
+      "tier2_denied_ping": {
+        "k": 161,
+        "n": 492,
+        "pct": 32.7,
+        "ci_low": 28.7,
+        "ci_high": 37.0
+      },
+      "tier3_loader_only": {
+        "k": 96,
+        "n": 492,
+        "pct": 19.5,
+        "ci_low": 16.3,
+        "ci_high": 23.2
+      },
+      "mobile_full_backdrop": {
+        "k": 226,
+        "n": 492,
+        "pct": 45.9,
+        "ci_low": 41.6,
+        "ci_high": 50.4
+      },
+      "mobile_h1_occluded": {
+        "k": 252,
+        "n": 492,
+        "pct": 51.2,
+        "ci_low": 46.8,
+        "ci_high": 55.6
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 18,
+        "n": 44,
+        "pct": 40.9,
+        "ci_low": 27.7,
+        "ci_high": 55.6
+      },
+      "llms_txt_total": {
+        "k": 186,
+        "n": 492,
+        "pct": 37.8,
+        "ci_low": 33.6,
+        "ci_high": 42.2
+      },
+      "llms_txt_shopify_default": {
+        "k": 113,
+        "n": 492,
+        "pct": 23.0,
+        "ci_low": 19.5,
+        "ci_high": 26.9
+      },
+      "llms_txt_custom": {
+        "k": 73,
+        "n": 492,
+        "pct": 14.8,
+        "ci_low": 12.0,
+        "ci_high": 18.3
+      },
+      "content_signal_any": {
+        "k": 18,
+        "n": 492,
+        "pct": 3.7,
+        "ci_low": 2.3,
+        "ci_high": 5.7
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 12,
+        "n": 18,
+        "pct": 66.7,
+        "ci_low": 43.7,
+        "ci_high": 83.7
+      },
+      "gptbot_blocked": {
+        "k": 26,
+        "n": 492,
+        "pct": 5.3,
+        "ci_low": 3.6,
+        "ci_high": 7.6
+      },
+      "claudebot_blocked": {
+        "k": 26,
+        "n": 492,
+        "pct": 5.3,
+        "ci_low": 3.6,
+        "ci_high": 7.6
+      },
+      "oai_searchbot_blocked": {
+        "k": 3,
+        "n": 492,
+        "pct": 0.6,
+        "ci_low": 0.2,
+        "ci_high": 1.8
+      },
+      "median_tag_wildwuchs": 3
+    },
+    "b2b_anfrage": {
+      "n": 480,
+      "sgtm_any": {
+        "k": 57,
+        "n": 480,
+        "pct": 11.9,
+        "ci_low": 9.3,
+        "ci_high": 15.1
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 36,
+        "n": 480,
+        "pct": 7.5,
+        "ci_low": 5.5,
+        "ci_high": 10.2
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 36,
+        "n": 57,
+        "pct": 63.2,
+        "ci_low": 50.2,
+        "ci_high": 74.5
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 36,
+        "n": 38,
+        "pct": 94.7,
+        "ci_low": 82.7,
+        "ci_high": 98.5
+      },
+      "sgtm_same_origin": {
+        "k": 19,
+        "n": 480,
+        "pct": 4.0,
+        "ci_low": 2.5,
+        "ci_high": 6.1
+      },
+      "gclid_survived": {
+        "k": 457,
+        "n": 480,
+        "pct": 95.2,
+        "ci_low": 92.9,
+        "ci_high": 96.8
+      },
+      "gclid_genuine_stripping": {
+        "k": 21,
+        "n": 480,
+        "pct": 4.4,
+        "ci_low": 2.9,
+        "ci_high": 6.6
+      },
+      "cmp_detected": {
+        "k": 399,
+        "n": 480,
+        "pct": 83.1,
+        "ci_low": 79.5,
+        "ci_high": 86.2
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 118,
+        "n": 399,
+        "pct": 29.6,
+        "ci_low": 25.3,
+        "ci_high": 34.2
+      },
+      "accept_clicked_of_cmp": {
+        "k": 334,
+        "n": 399,
+        "pct": 83.7,
+        "ci_low": 79.8,
+        "ci_high": 87.0
+      },
+      "reject_clicked_of_cmp": {
+        "k": 325,
+        "n": 399,
+        "pct": 81.5,
+        "ci_low": 77.3,
+        "ci_high": 85.0
+      },
+      "tier1_cold": {
+        "k": 131,
+        "n": 480,
+        "pct": 27.3,
+        "ci_low": 23.5,
+        "ci_high": 31.4
+      },
+      "tier2_denied_ping": {
+        "k": 127,
+        "n": 480,
+        "pct": 26.5,
+        "ci_low": 22.7,
+        "ci_high": 30.6
+      },
+      "tier3_loader_only": {
+        "k": 81,
+        "n": 480,
+        "pct": 16.9,
+        "ci_low": 13.8,
+        "ci_high": 20.5
+      },
+      "mobile_full_backdrop": {
+        "k": 225,
+        "n": 480,
+        "pct": 46.9,
+        "ci_low": 42.5,
+        "ci_high": 51.3
+      },
+      "mobile_h1_occluded": {
+        "k": 254,
+        "n": 480,
+        "pct": 52.9,
+        "ci_low": 48.4,
+        "ci_high": 57.3
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 18,
+        "n": 47,
+        "pct": 38.3,
+        "ci_low": 25.8,
+        "ci_high": 52.6
+      },
+      "llms_txt_total": {
+        "k": 168,
+        "n": 480,
+        "pct": 35.0,
+        "ci_low": 30.9,
+        "ci_high": 39.4
+      },
+      "llms_txt_shopify_default": {
+        "k": 6,
+        "n": 480,
+        "pct": 1.2,
+        "ci_low": 0.6,
+        "ci_high": 2.7
+      },
+      "llms_txt_custom": {
+        "k": 162,
+        "n": 480,
+        "pct": 33.8,
+        "ci_low": 29.7,
+        "ci_high": 38.1
+      },
+      "content_signal_any": {
+        "k": 25,
+        "n": 480,
+        "pct": 5.2,
+        "ci_low": 3.6,
+        "ci_high": 7.6
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 13,
+        "n": 25,
+        "pct": 52.0,
+        "ci_low": 33.5,
+        "ci_high": 70.0
+      },
+      "gptbot_blocked": {
+        "k": 18,
+        "n": 480,
+        "pct": 3.8,
+        "ci_low": 2.4,
+        "ci_high": 5.8
+      },
+      "claudebot_blocked": {
+        "k": 19,
+        "n": 480,
+        "pct": 4.0,
+        "ci_low": 2.5,
+        "ci_high": 6.1
+      },
+      "oai_searchbot_blocked": {
+        "k": 2,
+        "n": 480,
+        "pct": 0.4,
+        "ci_low": 0.1,
+        "ci_high": 1.5
+      },
+      "median_tag_wildwuchs": 2
+    }
+  },
+  "by_digital_size": {
+    "small_digital_footprint": {
+      "n": 554,
+      "sgtm_any": {
+        "k": 58,
+        "n": 554,
+        "pct": 10.5,
+        "ci_low": 8.2,
+        "ci_high": 13.3
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 45,
+        "n": 554,
+        "pct": 8.1,
+        "ci_low": 6.1,
+        "ci_high": 10.7
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 45,
+        "n": 58,
+        "pct": 77.6,
+        "ci_low": 65.3,
+        "ci_high": 86.4
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 45,
+        "n": 47,
+        "pct": 95.7,
+        "ci_low": 85.8,
+        "ci_high": 98.8
+      },
+      "sgtm_same_origin": {
+        "k": 11,
+        "n": 554,
+        "pct": 2.0,
+        "ci_low": 1.1,
+        "ci_high": 3.5
+      },
+      "gclid_survived": {
+        "k": 531,
+        "n": 554,
+        "pct": 95.8,
+        "ci_low": 93.8,
+        "ci_high": 97.2
+      },
+      "gclid_genuine_stripping": {
+        "k": 21,
+        "n": 554,
+        "pct": 3.8,
+        "ci_low": 2.5,
+        "ci_high": 5.7
+      },
+      "cmp_detected": {
+        "k": 476,
+        "n": 554,
+        "pct": 85.9,
+        "ci_low": 82.8,
+        "ci_high": 88.6
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 128,
+        "n": 476,
+        "pct": 26.9,
+        "ci_low": 23.1,
+        "ci_high": 31.0
+      },
+      "accept_clicked_of_cmp": {
+        "k": 397,
+        "n": 476,
+        "pct": 83.4,
+        "ci_low": 79.8,
+        "ci_high": 86.5
+      },
+      "reject_clicked_of_cmp": {
+        "k": 392,
+        "n": 476,
+        "pct": 82.4,
+        "ci_low": 78.7,
+        "ci_high": 85.5
+      },
+      "tier1_cold": {
+        "k": 171,
+        "n": 554,
+        "pct": 30.9,
+        "ci_low": 27.2,
+        "ci_high": 34.8
+      },
+      "tier2_denied_ping": {
+        "k": 147,
+        "n": 554,
+        "pct": 26.5,
+        "ci_low": 23.0,
+        "ci_high": 30.4
+      },
+      "tier3_loader_only": {
+        "k": 78,
+        "n": 554,
+        "pct": 14.1,
+        "ci_low": 11.4,
+        "ci_high": 17.2
+      },
+      "mobile_full_backdrop": {
+        "k": 237,
+        "n": 554,
+        "pct": 42.8,
+        "ci_low": 38.7,
+        "ci_high": 46.9
+      },
+      "mobile_h1_occluded": {
+        "k": 277,
+        "n": 554,
+        "pct": 50.0,
+        "ci_low": 45.9,
+        "ci_high": 54.1
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 13,
+        "n": 32,
+        "pct": 40.6,
+        "ci_low": 25.5,
+        "ci_high": 57.7
+      },
+      "llms_txt_total": {
+        "k": 202,
+        "n": 554,
+        "pct": 36.5,
+        "ci_low": 32.6,
+        "ci_high": 40.6
+      },
+      "llms_txt_shopify_default": {
+        "k": 66,
+        "n": 554,
+        "pct": 11.9,
+        "ci_low": 9.5,
+        "ci_high": 14.9
+      },
+      "llms_txt_custom": {
+        "k": 136,
+        "n": 554,
+        "pct": 24.5,
+        "ci_low": 21.1,
+        "ci_high": 28.3
+      },
+      "content_signal_any": {
+        "k": 17,
+        "n": 554,
+        "pct": 3.1,
+        "ci_low": 1.9,
+        "ci_high": 4.9
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 12,
+        "n": 17,
+        "pct": 70.6,
+        "ci_low": 46.9,
+        "ci_high": 86.7
+      },
+      "gptbot_blocked": {
+        "k": 22,
+        "n": 554,
+        "pct": 4.0,
+        "ci_low": 2.6,
+        "ci_high": 5.9
+      },
+      "claudebot_blocked": {
+        "k": 23,
+        "n": 554,
+        "pct": 4.2,
+        "ci_low": 2.8,
+        "ci_high": 6.2
+      },
+      "oai_searchbot_blocked": {
+        "k": 3,
+        "n": 554,
+        "pct": 0.5,
+        "ci_low": 0.2,
+        "ci_high": 1.6
+      },
+      "median_tag_wildwuchs": 2
+    },
+    "mid_digital_footprint": {
+      "n": 305,
+      "sgtm_any": {
+        "k": 88,
+        "n": 305,
+        "pct": 28.9,
+        "ci_low": 24.1,
+        "ci_high": 34.2
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 61,
+        "n": 305,
+        "pct": 20.0,
+        "ci_low": 15.9,
+        "ci_high": 24.8
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 61,
+        "n": 88,
+        "pct": 69.3,
+        "ci_low": 59.0,
+        "ci_high": 78.0
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 61,
+        "n": 68,
+        "pct": 89.7,
+        "ci_low": 80.2,
+        "ci_high": 94.9
+      },
+      "sgtm_same_origin": {
+        "k": 20,
+        "n": 305,
+        "pct": 6.6,
+        "ci_low": 4.3,
+        "ci_high": 9.9
+      },
+      "gclid_survived": {
+        "k": 288,
+        "n": 305,
+        "pct": 94.4,
+        "ci_low": 91.3,
+        "ci_high": 96.5
+      },
+      "gclid_genuine_stripping": {
+        "k": 16,
+        "n": 305,
+        "pct": 5.2,
+        "ci_low": 3.3,
+        "ci_high": 8.4
+      },
+      "cmp_detected": {
+        "k": 272,
+        "n": 305,
+        "pct": 89.2,
+        "ci_low": 85.2,
+        "ci_high": 92.2
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 103,
+        "n": 272,
+        "pct": 37.9,
+        "ci_low": 32.3,
+        "ci_high": 43.8
+      },
+      "accept_clicked_of_cmp": {
+        "k": 238,
+        "n": 272,
+        "pct": 87.5,
+        "ci_low": 83.0,
+        "ci_high": 90.9
+      },
+      "reject_clicked_of_cmp": {
+        "k": 218,
+        "n": 272,
+        "pct": 80.1,
+        "ci_low": 75.0,
+        "ci_high": 84.5
+      },
+      "tier1_cold": {
+        "k": 119,
+        "n": 305,
+        "pct": 39.0,
+        "ci_low": 33.7,
+        "ci_high": 44.6
+      },
+      "tier2_denied_ping": {
+        "k": 105,
+        "n": 305,
+        "pct": 34.4,
+        "ci_low": 29.3,
+        "ci_high": 39.9
+      },
+      "tier3_loader_only": {
+        "k": 63,
+        "n": 305,
+        "pct": 20.7,
+        "ci_low": 16.5,
+        "ci_high": 25.6
+      },
+      "mobile_full_backdrop": {
+        "k": 152,
+        "n": 305,
+        "pct": 49.8,
+        "ci_low": 44.3,
+        "ci_high": 55.4
+      },
+      "mobile_h1_occluded": {
+        "k": 167,
+        "n": 305,
+        "pct": 54.8,
+        "ci_low": 49.1,
+        "ci_high": 60.2
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 15,
+        "n": 37,
+        "pct": 40.5,
+        "ci_low": 26.3,
+        "ci_high": 56.5
+      },
+      "llms_txt_total": {
+        "k": 120,
+        "n": 305,
+        "pct": 39.3,
+        "ci_low": 34.0,
+        "ci_high": 44.9
+      },
+      "llms_txt_shopify_default": {
+        "k": 42,
+        "n": 305,
+        "pct": 13.8,
+        "ci_low": 10.4,
+        "ci_high": 18.1
+      },
+      "llms_txt_custom": {
+        "k": 78,
+        "n": 305,
+        "pct": 25.6,
+        "ci_low": 21.0,
+        "ci_high": 30.8
+      },
+      "content_signal_any": {
+        "k": 25,
+        "n": 305,
+        "pct": 8.2,
+        "ci_low": 5.6,
+        "ci_high": 11.8
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 13,
+        "n": 25,
+        "pct": 52.0,
+        "ci_low": 33.5,
+        "ci_high": 70.0
+      },
+      "gptbot_blocked": {
+        "k": 20,
+        "n": 305,
+        "pct": 6.6,
+        "ci_low": 4.3,
+        "ci_high": 9.9
+      },
+      "claudebot_blocked": {
+        "k": 20,
+        "n": 305,
+        "pct": 6.6,
+        "ci_low": 4.3,
+        "ci_high": 9.9
+      },
+      "oai_searchbot_blocked": {
+        "k": 2,
+        "n": 305,
+        "pct": 0.7,
+        "ci_low": 0.2,
+        "ci_high": 2.4
+      },
+      "median_tag_wildwuchs": 3
+    },
+    "large_digital_footprint": {
+      "n": 113,
+      "sgtm_any": {
+        "k": 55,
+        "n": 113,
+        "pct": 48.7,
+        "ci_low": 39.7,
+        "ci_high": 57.8
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 34,
+        "n": 113,
+        "pct": 30.1,
+        "ci_low": 22.4,
+        "ci_high": 39.1
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 34,
+        "n": 55,
+        "pct": 61.8,
+        "ci_low": 48.6,
+        "ci_high": 73.5
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 34,
+        "n": 40,
+        "pct": 85.0,
+        "ci_low": 70.9,
+        "ci_high": 92.9
+      },
+      "sgtm_same_origin": {
+        "k": 15,
+        "n": 113,
+        "pct": 13.3,
+        "ci_low": 8.2,
+        "ci_high": 20.8
+      },
+      "gclid_survived": {
+        "k": 107,
+        "n": 113,
+        "pct": 94.7,
+        "ci_low": 88.9,
+        "ci_high": 97.5
+      },
+      "gclid_genuine_stripping": {
+        "k": 5,
+        "n": 113,
+        "pct": 4.4,
+        "ci_low": 1.9,
+        "ci_high": 9.9
+      },
+      "cmp_detected": {
+        "k": 96,
+        "n": 113,
+        "pct": 85.0,
+        "ci_low": 77.2,
+        "ci_high": 90.4
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 33,
+        "n": 96,
+        "pct": 34.4,
+        "ci_low": 25.6,
+        "ci_high": 44.3
+      },
+      "accept_clicked_of_cmp": {
+        "k": 78,
+        "n": 96,
+        "pct": 81.2,
+        "ci_low": 72.3,
+        "ci_high": 87.8
+      },
+      "reject_clicked_of_cmp": {
+        "k": 82,
+        "n": 96,
+        "pct": 85.4,
+        "ci_low": 77.0,
+        "ci_high": 91.1
+      },
+      "tier1_cold": {
+        "k": 35,
+        "n": 113,
+        "pct": 31.0,
+        "ci_low": 23.2,
+        "ci_high": 40.0
+      },
+      "tier2_denied_ping": {
+        "k": 36,
+        "n": 113,
+        "pct": 31.9,
+        "ci_low": 24.0,
+        "ci_high": 40.9
+      },
+      "tier3_loader_only": {
+        "k": 36,
+        "n": 113,
+        "pct": 31.9,
+        "ci_low": 24.0,
+        "ci_high": 40.9
+      },
+      "mobile_full_backdrop": {
+        "k": 62,
+        "n": 113,
+        "pct": 54.9,
+        "ci_low": 45.7,
+        "ci_high": 63.7
+      },
+      "mobile_h1_occluded": {
+        "k": 62,
+        "n": 113,
+        "pct": 54.9,
+        "ci_low": 45.7,
+        "ci_high": 63.7
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 8,
+        "n": 22,
+        "pct": 36.4,
+        "ci_low": 19.7,
+        "ci_high": 57.0
+      },
+      "llms_txt_total": {
+        "k": 32,
+        "n": 113,
+        "pct": 28.3,
+        "ci_low": 20.8,
+        "ci_high": 37.2
+      },
+      "llms_txt_shopify_default": {
+        "k": 11,
+        "n": 113,
+        "pct": 9.7,
+        "ci_low": 5.5,
+        "ci_high": 16.6
+      },
+      "llms_txt_custom": {
+        "k": 21,
+        "n": 113,
+        "pct": 18.6,
+        "ci_low": 12.5,
+        "ci_high": 26.7
+      },
+      "content_signal_any": {
+        "k": 1,
+        "n": 113,
+        "pct": 0.9,
+        "ci_low": 0.2,
+        "ci_high": 4.8
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 0,
+        "n": 1,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 79.3
+      },
+      "gptbot_blocked": {
+        "k": 2,
+        "n": 113,
+        "pct": 1.8,
+        "ci_low": 0.5,
+        "ci_high": 6.2
+      },
+      "claudebot_blocked": {
+        "k": 2,
+        "n": 113,
+        "pct": 1.8,
+        "ci_low": 0.5,
+        "ci_high": 6.2
+      },
+      "oai_searchbot_blocked": {
+        "k": 0,
+        "n": 113,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.3
+      },
+      "median_tag_wildwuchs": 5
+    }
+  },
+  "by_industry": {
+    "b2b_saas": {
+      "n": 99,
+      "sgtm_any": {
+        "k": 19,
+        "n": 99,
+        "pct": 19.2,
+        "ci_low": 12.6,
+        "ci_high": 28.0
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 15,
+        "n": 99,
+        "pct": 15.2,
+        "ci_low": 9.4,
+        "ci_high": 23.5
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 15,
+        "n": 19,
+        "pct": 78.9,
+        "ci_low": 56.7,
+        "ci_high": 91.5
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 15,
+        "n": 15,
+        "pct": 100.0,
+        "ci_low": 79.6,
+        "ci_high": 100.0
+      },
+      "sgtm_same_origin": {
+        "k": 4,
+        "n": 99,
+        "pct": 4.0,
+        "ci_low": 1.6,
+        "ci_high": 9.9
+      },
+      "gclid_survived": {
+        "k": 96,
+        "n": 99,
+        "pct": 97.0,
+        "ci_low": 91.5,
+        "ci_high": 99.0
+      },
+      "gclid_genuine_stripping": {
+        "k": 3,
+        "n": 99,
+        "pct": 3.0,
+        "ci_low": 1.0,
+        "ci_high": 8.5
+      },
+      "cmp_detected": {
+        "k": 80,
+        "n": 99,
+        "pct": 80.8,
+        "ci_low": 72.0,
+        "ci_high": 87.4
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 22,
+        "n": 80,
+        "pct": 27.5,
+        "ci_low": 18.9,
+        "ci_high": 38.1
+      },
+      "accept_clicked_of_cmp": {
+        "k": 72,
+        "n": 80,
+        "pct": 90.0,
+        "ci_low": 81.5,
+        "ci_high": 94.8
+      },
+      "reject_clicked_of_cmp": {
+        "k": 70,
+        "n": 80,
+        "pct": 87.5,
+        "ci_low": 78.5,
+        "ci_high": 93.1
+      },
+      "tier1_cold": {
+        "k": 22,
+        "n": 99,
+        "pct": 22.2,
+        "ci_low": 15.2,
+        "ci_high": 31.4
+      },
+      "tier2_denied_ping": {
+        "k": 26,
+        "n": 99,
+        "pct": 26.3,
+        "ci_low": 18.6,
+        "ci_high": 35.7
+      },
+      "tier3_loader_only": {
+        "k": 23,
+        "n": 99,
+        "pct": 23.2,
+        "ci_low": 16.0,
+        "ci_high": 32.5
+      },
+      "mobile_full_backdrop": {
+        "k": 45,
+        "n": 99,
+        "pct": 45.5,
+        "ci_low": 36.0,
+        "ci_high": 55.2
+      },
+      "mobile_h1_occluded": {
+        "k": 57,
+        "n": 99,
+        "pct": 57.6,
+        "ci_low": 47.7,
+        "ci_high": 66.8
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 2,
+        "n": 11,
+        "pct": 18.2,
+        "ci_low": 5.1,
+        "ci_high": 47.7
+      },
+      "llms_txt_total": {
+        "k": 43,
+        "n": 99,
+        "pct": 43.4,
+        "ci_low": 34.1,
+        "ci_high": 53.3
+      },
+      "llms_txt_shopify_default": {
+        "k": 0,
+        "n": 99,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.7
+      },
+      "llms_txt_custom": {
+        "k": 43,
+        "n": 99,
+        "pct": 43.4,
+        "ci_low": 34.1,
+        "ci_high": 53.3
+      },
+      "content_signal_any": {
+        "k": 6,
+        "n": 99,
+        "pct": 6.1,
+        "ci_low": 2.8,
+        "ci_high": 12.6
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 1,
+        "n": 6,
+        "pct": 16.7,
+        "ci_low": 3.0,
+        "ci_high": 56.4
+      },
+      "gptbot_blocked": {
+        "k": 2,
+        "n": 99,
+        "pct": 2.0,
+        "ci_low": 0.6,
+        "ci_high": 7.1
+      },
+      "claudebot_blocked": {
+        "k": 2,
+        "n": 99,
+        "pct": 2.0,
+        "ci_low": 0.6,
+        "ci_high": 7.1
+      },
+      "oai_searchbot_blocked": {
+        "k": 0,
+        "n": 99,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.7
+      },
+      "median_tag_wildwuchs": 3
+    },
+    "buero_objekt_werbetechnik": {
+      "n": 94,
+      "sgtm_any": {
+        "k": 13,
+        "n": 94,
+        "pct": 13.8,
+        "ci_low": 8.3,
+        "ci_high": 22.2
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 6,
+        "n": 94,
+        "pct": 6.4,
+        "ci_low": 3.0,
+        "ci_high": 13.2
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 6,
+        "n": 13,
+        "pct": 46.2,
+        "ci_low": 23.2,
+        "ci_high": 70.9
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 6,
+        "n": 8,
+        "pct": 75.0,
+        "ci_low": 40.9,
+        "ci_high": 92.9
+      },
+      "sgtm_same_origin": {
+        "k": 5,
+        "n": 94,
+        "pct": 5.3,
+        "ci_low": 2.3,
+        "ci_high": 11.9
+      },
+      "gclid_survived": {
+        "k": 93,
+        "n": 94,
+        "pct": 98.9,
+        "ci_low": 94.2,
+        "ci_high": 99.8
+      },
+      "gclid_genuine_stripping": {
+        "k": 1,
+        "n": 94,
+        "pct": 1.1,
+        "ci_low": 0.2,
+        "ci_high": 5.8
+      },
+      "cmp_detected": {
+        "k": 79,
+        "n": 94,
+        "pct": 84.0,
+        "ci_low": 75.3,
+        "ci_high": 90.1
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 32,
+        "n": 79,
+        "pct": 40.5,
+        "ci_low": 30.4,
+        "ci_high": 51.5
+      },
+      "accept_clicked_of_cmp": {
+        "k": 65,
+        "n": 79,
+        "pct": 82.3,
+        "ci_low": 72.4,
+        "ci_high": 89.1
+      },
+      "reject_clicked_of_cmp": {
+        "k": 60,
+        "n": 79,
+        "pct": 75.9,
+        "ci_low": 65.5,
+        "ci_high": 84.0
+      },
+      "tier1_cold": {
+        "k": 35,
+        "n": 94,
+        "pct": 37.2,
+        "ci_low": 28.1,
+        "ci_high": 47.3
+      },
+      "tier2_denied_ping": {
+        "k": 34,
+        "n": 94,
+        "pct": 36.2,
+        "ci_low": 27.2,
+        "ci_high": 46.2
+      },
+      "tier3_loader_only": {
+        "k": 15,
+        "n": 94,
+        "pct": 16.0,
+        "ci_low": 9.9,
+        "ci_high": 24.7
+      },
+      "mobile_full_backdrop": {
+        "k": 39,
+        "n": 94,
+        "pct": 41.5,
+        "ci_low": 32.1,
+        "ci_high": 51.6
+      },
+      "mobile_h1_occluded": {
+        "k": 43,
+        "n": 94,
+        "pct": 45.7,
+        "ci_low": 36.0,
+        "ci_high": 55.8
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 1,
+        "n": 6,
+        "pct": 16.7,
+        "ci_low": 3.0,
+        "ci_high": 56.4
+      },
+      "llms_txt_total": {
+        "k": 35,
+        "n": 94,
+        "pct": 37.2,
+        "ci_low": 28.1,
+        "ci_high": 47.3
+      },
+      "llms_txt_shopify_default": {
+        "k": 5,
+        "n": 94,
+        "pct": 5.3,
+        "ci_low": 2.3,
+        "ci_high": 11.9
+      },
+      "llms_txt_custom": {
+        "k": 30,
+        "n": 94,
+        "pct": 31.9,
+        "ci_low": 23.4,
+        "ci_high": 41.9
+      },
+      "content_signal_any": {
+        "k": 6,
+        "n": 94,
+        "pct": 6.4,
+        "ci_low": 3.0,
+        "ci_high": 13.2
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 4,
+        "n": 6,
+        "pct": 66.7,
+        "ci_low": 30.0,
+        "ci_high": 90.3
+      },
+      "gptbot_blocked": {
+        "k": 4,
+        "n": 94,
+        "pct": 4.3,
+        "ci_low": 1.7,
+        "ci_high": 10.4
+      },
+      "claudebot_blocked": {
+        "k": 5,
+        "n": 94,
+        "pct": 5.3,
+        "ci_low": 2.3,
+        "ci_high": 11.9
+      },
+      "oai_searchbot_blocked": {
+        "k": 1,
+        "n": 94,
+        "pct": 1.1,
+        "ci_low": 0.2,
+        "ci_high": 5.8
+      },
+      "median_tag_wildwuchs": 2
+    },
+    "industrie_fertigung": {
+      "n": 92,
+      "sgtm_any": {
+        "k": 3,
+        "n": 92,
+        "pct": 3.3,
+        "ci_low": 1.1,
+        "ci_high": 9.2
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 1,
+        "n": 92,
+        "pct": 1.1,
+        "ci_low": 0.2,
+        "ci_high": 5.9
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 1,
+        "n": 3,
+        "pct": 33.3,
+        "ci_low": 6.1,
+        "ci_high": 79.2
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 1,
+        "n": 1,
+        "pct": 100.0,
+        "ci_low": 20.7,
+        "ci_high": 100.0
+      },
+      "sgtm_same_origin": {
+        "k": 2,
+        "n": 92,
+        "pct": 2.2,
+        "ci_low": 0.6,
+        "ci_high": 7.6
+      },
+      "gclid_survived": {
+        "k": 89,
+        "n": 92,
+        "pct": 96.7,
+        "ci_low": 90.8,
+        "ci_high": 98.9
+      },
+      "gclid_genuine_stripping": {
+        "k": 1,
+        "n": 92,
+        "pct": 1.1,
+        "ci_low": 0.2,
+        "ci_high": 5.9
+      },
+      "cmp_detected": {
+        "k": 76,
+        "n": 92,
+        "pct": 82.6,
+        "ci_low": 73.6,
+        "ci_high": 89.0
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 22,
+        "n": 76,
+        "pct": 28.9,
+        "ci_low": 20.0,
+        "ci_high": 40.0
+      },
+      "accept_clicked_of_cmp": {
+        "k": 64,
+        "n": 76,
+        "pct": 84.2,
+        "ci_low": 74.4,
+        "ci_high": 90.7
+      },
+      "reject_clicked_of_cmp": {
+        "k": 61,
+        "n": 76,
+        "pct": 80.3,
+        "ci_low": 70.0,
+        "ci_high": 87.7
+      },
+      "tier1_cold": {
+        "k": 17,
+        "n": 92,
+        "pct": 18.5,
+        "ci_low": 11.9,
+        "ci_high": 27.6
+      },
+      "tier2_denied_ping": {
+        "k": 17,
+        "n": 92,
+        "pct": 18.5,
+        "ci_low": 11.9,
+        "ci_high": 27.6
+      },
+      "tier3_loader_only": {
+        "k": 10,
+        "n": 92,
+        "pct": 10.9,
+        "ci_low": 6.0,
+        "ci_high": 18.9
+      },
+      "mobile_full_backdrop": {
+        "k": 46,
+        "n": 92,
+        "pct": 50.0,
+        "ci_low": 40.0,
+        "ci_high": 60.0
+      },
+      "mobile_h1_occluded": {
+        "k": 50,
+        "n": 92,
+        "pct": 54.3,
+        "ci_low": 44.2,
+        "ci_high": 64.1
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 5,
+        "n": 7,
+        "pct": 71.4,
+        "ci_low": 35.9,
+        "ci_high": 91.8
+      },
+      "llms_txt_total": {
+        "k": 23,
+        "n": 92,
+        "pct": 25.0,
+        "ci_low": 17.3,
+        "ci_high": 34.7
+      },
+      "llms_txt_shopify_default": {
+        "k": 0,
+        "n": 92,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 4.0
+      },
+      "llms_txt_custom": {
+        "k": 23,
+        "n": 92,
+        "pct": 25.0,
+        "ci_low": 17.3,
+        "ci_high": 34.7
+      },
+      "content_signal_any": {
+        "k": 2,
+        "n": 92,
+        "pct": 2.2,
+        "ci_low": 0.6,
+        "ci_high": 7.6
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 2,
+        "n": 2,
+        "pct": 100.0,
+        "ci_low": 34.2,
+        "ci_high": 100.0
+      },
+      "gptbot_blocked": {
+        "k": 3,
+        "n": 92,
+        "pct": 3.3,
+        "ci_low": 1.1,
+        "ci_high": 9.2
+      },
+      "claudebot_blocked": {
+        "k": 4,
+        "n": 92,
+        "pct": 4.3,
+        "ci_low": 1.7,
+        "ci_high": 10.7
+      },
+      "oai_searchbot_blocked": {
+        "k": 0,
+        "n": 92,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 4.0
+      },
+      "median_tag_wildwuchs": 1
+    },
+    "it_systemhaus_cyber": {
+      "n": 97,
+      "sgtm_any": {
+        "k": 8,
+        "n": 97,
+        "pct": 8.2,
+        "ci_low": 4.2,
+        "ci_high": 15.4
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 5,
+        "n": 97,
+        "pct": 5.2,
+        "ci_low": 2.2,
+        "ci_high": 11.5
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 5,
+        "n": 8,
+        "pct": 62.5,
+        "ci_low": 30.6,
+        "ci_high": 86.3
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 5,
+        "n": 5,
+        "pct": 100.0,
+        "ci_low": 56.6,
+        "ci_high": 100.0
+      },
+      "sgtm_same_origin": {
+        "k": 3,
+        "n": 97,
+        "pct": 3.1,
+        "ci_low": 1.1,
+        "ci_high": 8.7
+      },
+      "gclid_survived": {
+        "k": 88,
+        "n": 97,
+        "pct": 90.7,
+        "ci_low": 83.3,
+        "ci_high": 95.0
+      },
+      "gclid_genuine_stripping": {
+        "k": 9,
+        "n": 97,
+        "pct": 9.3,
+        "ci_low": 5.0,
+        "ci_high": 16.7
+      },
+      "cmp_detected": {
+        "k": 77,
+        "n": 97,
+        "pct": 79.4,
+        "ci_low": 70.3,
+        "ci_high": 86.2
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 15,
+        "n": 77,
+        "pct": 19.5,
+        "ci_low": 12.2,
+        "ci_high": 29.7
+      },
+      "accept_clicked_of_cmp": {
+        "k": 57,
+        "n": 77,
+        "pct": 74.0,
+        "ci_low": 63.3,
+        "ci_high": 82.5
+      },
+      "reject_clicked_of_cmp": {
+        "k": 69,
+        "n": 77,
+        "pct": 89.6,
+        "ci_low": 80.8,
+        "ci_high": 94.6
+      },
+      "tier1_cold": {
+        "k": 26,
+        "n": 97,
+        "pct": 26.8,
+        "ci_low": 19.0,
+        "ci_high": 36.4
+      },
+      "tier2_denied_ping": {
+        "k": 20,
+        "n": 97,
+        "pct": 20.6,
+        "ci_low": 13.8,
+        "ci_high": 29.7
+      },
+      "tier3_loader_only": {
+        "k": 12,
+        "n": 97,
+        "pct": 12.4,
+        "ci_low": 7.2,
+        "ci_high": 20.4
+      },
+      "mobile_full_backdrop": {
+        "k": 44,
+        "n": 97,
+        "pct": 45.4,
+        "ci_low": 35.8,
+        "ci_high": 55.3
+      },
+      "mobile_h1_occluded": {
+        "k": 46,
+        "n": 97,
+        "pct": 47.4,
+        "ci_low": 37.8,
+        "ci_high": 57.3
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 7,
+        "n": 15,
+        "pct": 46.7,
+        "ci_low": 24.8,
+        "ci_high": 69.9
+      },
+      "llms_txt_total": {
+        "k": 46,
+        "n": 97,
+        "pct": 47.4,
+        "ci_low": 37.8,
+        "ci_high": 57.3
+      },
+      "llms_txt_shopify_default": {
+        "k": 0,
+        "n": 97,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.8
+      },
+      "llms_txt_custom": {
+        "k": 46,
+        "n": 97,
+        "pct": 47.4,
+        "ci_low": 37.8,
+        "ci_high": 57.3
+      },
+      "content_signal_any": {
+        "k": 8,
+        "n": 97,
+        "pct": 8.2,
+        "ci_low": 4.2,
+        "ci_high": 15.4
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 3,
+        "n": 8,
+        "pct": 37.5,
+        "ci_low": 13.7,
+        "ci_high": 69.4
+      },
+      "gptbot_blocked": {
+        "k": 2,
+        "n": 97,
+        "pct": 2.1,
+        "ci_low": 0.6,
+        "ci_high": 7.2
+      },
+      "claudebot_blocked": {
+        "k": 2,
+        "n": 97,
+        "pct": 2.1,
+        "ci_low": 0.6,
+        "ci_high": 7.2
+      },
+      "oai_searchbot_blocked": {
+        "k": 0,
+        "n": 97,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.8
+      },
+      "median_tag_wildwuchs": 2
+    },
+    "kaffee_wein_feinkost": {
+      "n": 99,
+      "sgtm_any": {
+        "k": 14,
+        "n": 99,
+        "pct": 14.1,
+        "ci_low": 8.6,
+        "ci_high": 22.3
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 11,
+        "n": 99,
+        "pct": 11.1,
+        "ci_low": 6.3,
+        "ci_high": 18.8
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 11,
+        "n": 14,
+        "pct": 78.6,
+        "ci_low": 52.4,
+        "ci_high": 92.4
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 11,
+        "n": 12,
+        "pct": 91.7,
+        "ci_low": 64.6,
+        "ci_high": 98.5
+      },
+      "sgtm_same_origin": {
+        "k": 2,
+        "n": 99,
+        "pct": 2.0,
+        "ci_low": 0.6,
+        "ci_high": 7.1
+      },
+      "gclid_survived": {
+        "k": 95,
+        "n": 99,
+        "pct": 96.0,
+        "ci_low": 90.1,
+        "ci_high": 98.4
+      },
+      "gclid_genuine_stripping": {
+        "k": 4,
+        "n": 99,
+        "pct": 4.0,
+        "ci_low": 1.6,
+        "ci_high": 9.9
+      },
+      "cmp_detected": {
+        "k": 89,
+        "n": 99,
+        "pct": 89.9,
+        "ci_low": 82.4,
+        "ci_high": 94.4
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 20,
+        "n": 89,
+        "pct": 22.5,
+        "ci_low": 15.0,
+        "ci_high": 32.2
+      },
+      "accept_clicked_of_cmp": {
+        "k": 76,
+        "n": 89,
+        "pct": 85.4,
+        "ci_low": 76.6,
+        "ci_high": 91.3
+      },
+      "reject_clicked_of_cmp": {
+        "k": 75,
+        "n": 89,
+        "pct": 84.3,
+        "ci_low": 75.3,
+        "ci_high": 90.4
+      },
+      "tier1_cold": {
+        "k": 38,
+        "n": 99,
+        "pct": 38.4,
+        "ci_low": 29.4,
+        "ci_high": 48.2
+      },
+      "tier2_denied_ping": {
+        "k": 29,
+        "n": 99,
+        "pct": 29.3,
+        "ci_low": 21.2,
+        "ci_high": 38.9
+      },
+      "tier3_loader_only": {
+        "k": 15,
+        "n": 99,
+        "pct": 15.2,
+        "ci_low": 9.4,
+        "ci_high": 23.5
+      },
+      "mobile_full_backdrop": {
+        "k": 43,
+        "n": 99,
+        "pct": 43.4,
+        "ci_low": 34.1,
+        "ci_high": 53.3
+      },
+      "mobile_h1_occluded": {
+        "k": 47,
+        "n": 99,
+        "pct": 47.5,
+        "ci_low": 37.9,
+        "ci_high": 57.2
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 2,
+        "n": 3,
+        "pct": 66.7,
+        "ci_low": 20.8,
+        "ci_high": 93.9
+      },
+      "llms_txt_total": {
+        "k": 41,
+        "n": 99,
+        "pct": 41.4,
+        "ci_low": 32.2,
+        "ci_high": 51.3
+      },
+      "llms_txt_shopify_default": {
+        "k": 32,
+        "n": 99,
+        "pct": 32.3,
+        "ci_low": 23.9,
+        "ci_high": 42.0
+      },
+      "llms_txt_custom": {
+        "k": 9,
+        "n": 99,
+        "pct": 9.1,
+        "ci_low": 4.9,
+        "ci_high": 16.4
+      },
+      "content_signal_any": {
+        "k": 2,
+        "n": 99,
+        "pct": 2.0,
+        "ci_low": 0.6,
+        "ci_high": 7.1
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 1,
+        "n": 2,
+        "pct": 50.0,
+        "ci_low": 9.5,
+        "ci_high": 90.5
+      },
+      "gptbot_blocked": {
+        "k": 3,
+        "n": 99,
+        "pct": 3.0,
+        "ci_low": 1.0,
+        "ci_high": 8.5
+      },
+      "claudebot_blocked": {
+        "k": 3,
+        "n": 99,
+        "pct": 3.0,
+        "ci_low": 1.0,
+        "ci_high": 8.5
+      },
+      "oai_searchbot_blocked": {
+        "k": 0,
+        "n": 99,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.7
+      },
+      "median_tag_wildwuchs": 2
+    },
+    "logistik_foerdertechnik": {
+      "n": 98,
+      "sgtm_any": {
+        "k": 14,
+        "n": 98,
+        "pct": 14.3,
+        "ci_low": 8.7,
+        "ci_high": 22.6
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 9,
+        "n": 98,
+        "pct": 9.2,
+        "ci_low": 4.9,
+        "ci_high": 16.5
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 9,
+        "n": 14,
+        "pct": 64.3,
+        "ci_low": 38.8,
+        "ci_high": 83.7
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 9,
+        "n": 9,
+        "pct": 100.0,
+        "ci_low": 70.1,
+        "ci_high": 100.0
+      },
+      "sgtm_same_origin": {
+        "k": 5,
+        "n": 98,
+        "pct": 5.1,
+        "ci_low": 2.2,
+        "ci_high": 11.4
+      },
+      "gclid_survived": {
+        "k": 91,
+        "n": 98,
+        "pct": 92.9,
+        "ci_low": 86.0,
+        "ci_high": 96.5
+      },
+      "gclid_genuine_stripping": {
+        "k": 7,
+        "n": 98,
+        "pct": 7.1,
+        "ci_low": 3.5,
+        "ci_high": 14.0
+      },
+      "cmp_detected": {
+        "k": 87,
+        "n": 98,
+        "pct": 88.8,
+        "ci_low": 81.0,
+        "ci_high": 93.6
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 27,
+        "n": 87,
+        "pct": 31.0,
+        "ci_low": 22.3,
+        "ci_high": 41.4
+      },
+      "accept_clicked_of_cmp": {
+        "k": 76,
+        "n": 87,
+        "pct": 87.4,
+        "ci_low": 78.8,
+        "ci_high": 92.8
+      },
+      "reject_clicked_of_cmp": {
+        "k": 65,
+        "n": 87,
+        "pct": 74.7,
+        "ci_low": 64.7,
+        "ci_high": 82.7
+      },
+      "tier1_cold": {
+        "k": 31,
+        "n": 98,
+        "pct": 31.6,
+        "ci_low": 23.3,
+        "ci_high": 41.4
+      },
+      "tier2_denied_ping": {
+        "k": 30,
+        "n": 98,
+        "pct": 30.6,
+        "ci_low": 22.4,
+        "ci_high": 40.3
+      },
+      "tier3_loader_only": {
+        "k": 21,
+        "n": 98,
+        "pct": 21.4,
+        "ci_low": 14.5,
+        "ci_high": 30.5
+      },
+      "mobile_full_backdrop": {
+        "k": 51,
+        "n": 98,
+        "pct": 52.0,
+        "ci_low": 42.3,
+        "ci_high": 61.7
+      },
+      "mobile_h1_occluded": {
+        "k": 58,
+        "n": 98,
+        "pct": 59.2,
+        "ci_low": 49.3,
+        "ci_high": 68.4
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 3,
+        "n": 8,
+        "pct": 37.5,
+        "ci_low": 13.7,
+        "ci_high": 69.4
+      },
+      "llms_txt_total": {
+        "k": 21,
+        "n": 98,
+        "pct": 21.4,
+        "ci_low": 14.5,
+        "ci_high": 30.5
+      },
+      "llms_txt_shopify_default": {
+        "k": 1,
+        "n": 98,
+        "pct": 1.0,
+        "ci_low": 0.2,
+        "ci_high": 5.6
+      },
+      "llms_txt_custom": {
+        "k": 20,
+        "n": 98,
+        "pct": 20.4,
+        "ci_low": 13.6,
+        "ci_high": 29.4
+      },
+      "content_signal_any": {
+        "k": 3,
+        "n": 98,
+        "pct": 3.1,
+        "ci_low": 1.0,
+        "ci_high": 8.6
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 3,
+        "n": 3,
+        "pct": 100.0,
+        "ci_low": 43.9,
+        "ci_high": 100.0
+      },
+      "gptbot_blocked": {
+        "k": 7,
+        "n": 98,
+        "pct": 7.1,
+        "ci_low": 3.5,
+        "ci_high": 14.0
+      },
+      "claudebot_blocked": {
+        "k": 6,
+        "n": 98,
+        "pct": 6.1,
+        "ci_low": 2.8,
+        "ci_high": 12.7
+      },
+      "oai_searchbot_blocked": {
+        "k": 1,
+        "n": 98,
+        "pct": 1.0,
+        "ci_low": 0.2,
+        "ci_high": 5.6
+      },
+      "median_tag_wildwuchs": 3
+    },
+    "mode_schuhe": {
+      "n": 99,
+      "sgtm_any": {
+        "k": 41,
+        "n": 99,
+        "pct": 41.4,
+        "ci_low": 32.2,
+        "ci_high": 51.3
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 28,
+        "n": 99,
+        "pct": 28.3,
+        "ci_low": 20.4,
+        "ci_high": 37.8
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 28,
+        "n": 41,
+        "pct": 68.3,
+        "ci_low": 53.0,
+        "ci_high": 80.4
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 28,
+        "n": 33,
+        "pct": 84.8,
+        "ci_low": 69.1,
+        "ci_high": 93.3
+      },
+      "sgtm_same_origin": {
+        "k": 8,
+        "n": 99,
+        "pct": 8.1,
+        "ci_low": 4.2,
+        "ci_high": 15.1
+      },
+      "gclid_survived": {
+        "k": 94,
+        "n": 99,
+        "pct": 94.9,
+        "ci_low": 88.7,
+        "ci_high": 97.8
+      },
+      "gclid_genuine_stripping": {
+        "k": 4,
+        "n": 99,
+        "pct": 4.0,
+        "ci_low": 1.6,
+        "ci_high": 9.9
+      },
+      "cmp_detected": {
+        "k": 91,
+        "n": 99,
+        "pct": 91.9,
+        "ci_low": 84.9,
+        "ci_high": 95.8
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 29,
+        "n": 91,
+        "pct": 31.9,
+        "ci_low": 23.2,
+        "ci_high": 42.0
+      },
+      "accept_clicked_of_cmp": {
+        "k": 77,
+        "n": 91,
+        "pct": 84.6,
+        "ci_low": 75.8,
+        "ci_high": 90.6
+      },
+      "reject_clicked_of_cmp": {
+        "k": 81,
+        "n": 91,
+        "pct": 89.0,
+        "ci_low": 80.9,
+        "ci_high": 93.9
+      },
+      "tier1_cold": {
+        "k": 35,
+        "n": 99,
+        "pct": 35.4,
+        "ci_low": 26.6,
+        "ci_high": 45.2
+      },
+      "tier2_denied_ping": {
+        "k": 37,
+        "n": 99,
+        "pct": 37.4,
+        "ci_low": 28.5,
+        "ci_high": 47.2
+      },
+      "tier3_loader_only": {
+        "k": 28,
+        "n": 99,
+        "pct": 28.3,
+        "ci_low": 20.4,
+        "ci_high": 37.8
+      },
+      "mobile_full_backdrop": {
+        "k": 47,
+        "n": 99,
+        "pct": 47.5,
+        "ci_low": 37.9,
+        "ci_high": 57.2
+      },
+      "mobile_h1_occluded": {
+        "k": 55,
+        "n": 99,
+        "pct": 55.6,
+        "ci_low": 45.7,
+        "ci_high": 65.0
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 7,
+        "n": 17,
+        "pct": 41.2,
+        "ci_low": 21.6,
+        "ci_high": 64.0
+      },
+      "llms_txt_total": {
+        "k": 29,
+        "n": 99,
+        "pct": 29.3,
+        "ci_low": 21.2,
+        "ci_high": 38.9
+      },
+      "llms_txt_shopify_default": {
+        "k": 18,
+        "n": 99,
+        "pct": 18.2,
+        "ci_low": 11.8,
+        "ci_high": 26.9
+      },
+      "llms_txt_custom": {
+        "k": 11,
+        "n": 99,
+        "pct": 11.1,
+        "ci_low": 6.3,
+        "ci_high": 18.8
+      },
+      "content_signal_any": {
+        "k": 4,
+        "n": 99,
+        "pct": 4.0,
+        "ci_low": 1.6,
+        "ci_high": 9.9
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 4,
+        "n": 4,
+        "pct": 100.0,
+        "ci_low": 51.0,
+        "ci_high": 100.0
+      },
+      "gptbot_blocked": {
+        "k": 4,
+        "n": 99,
+        "pct": 4.0,
+        "ci_low": 1.6,
+        "ci_high": 9.9
+      },
+      "claudebot_blocked": {
+        "k": 5,
+        "n": 99,
+        "pct": 5.1,
+        "ci_low": 2.2,
+        "ci_high": 11.3
+      },
+      "oai_searchbot_blocked": {
+        "k": 0,
+        "n": 99,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.7
+      },
+      "median_tag_wildwuchs": 4
+    },
+    "moebel_wohnen": {
+      "n": 99,
+      "sgtm_any": {
+        "k": 35,
+        "n": 99,
+        "pct": 35.4,
+        "ci_low": 26.6,
+        "ci_high": 45.2
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 26,
+        "n": 99,
+        "pct": 26.3,
+        "ci_low": 18.6,
+        "ci_high": 35.7
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 26,
+        "n": 35,
+        "pct": 74.3,
+        "ci_low": 57.9,
+        "ci_high": 85.8
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 26,
+        "n": 30,
+        "pct": 86.7,
+        "ci_low": 70.3,
+        "ci_high": 94.7
+      },
+      "sgtm_same_origin": {
+        "k": 5,
+        "n": 99,
+        "pct": 5.1,
+        "ci_low": 2.2,
+        "ci_high": 11.3
+      },
+      "gclid_survived": {
+        "k": 97,
+        "n": 99,
+        "pct": 98.0,
+        "ci_low": 92.9,
+        "ci_high": 99.4
+      },
+      "gclid_genuine_stripping": {
+        "k": 2,
+        "n": 99,
+        "pct": 2.0,
+        "ci_low": 0.6,
+        "ci_high": 7.1
+      },
+      "cmp_detected": {
+        "k": 91,
+        "n": 99,
+        "pct": 91.9,
+        "ci_low": 84.9,
+        "ci_high": 95.8
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 36,
+        "n": 91,
+        "pct": 39.6,
+        "ci_low": 30.1,
+        "ci_high": 49.8
+      },
+      "accept_clicked_of_cmp": {
+        "k": 79,
+        "n": 91,
+        "pct": 86.8,
+        "ci_low": 78.4,
+        "ci_high": 92.3
+      },
+      "reject_clicked_of_cmp": {
+        "k": 71,
+        "n": 91,
+        "pct": 78.0,
+        "ci_low": 68.5,
+        "ci_high": 85.3
+      },
+      "tier1_cold": {
+        "k": 40,
+        "n": 99,
+        "pct": 40.4,
+        "ci_low": 31.3,
+        "ci_high": 50.3
+      },
+      "tier2_denied_ping": {
+        "k": 33,
+        "n": 99,
+        "pct": 33.3,
+        "ci_low": 24.8,
+        "ci_high": 43.1
+      },
+      "tier3_loader_only": {
+        "k": 22,
+        "n": 99,
+        "pct": 22.2,
+        "ci_low": 15.2,
+        "ci_high": 31.4
+      },
+      "mobile_full_backdrop": {
+        "k": 46,
+        "n": 99,
+        "pct": 46.5,
+        "ci_low": 37.0,
+        "ci_high": 56.2
+      },
+      "mobile_h1_occluded": {
+        "k": 51,
+        "n": 99,
+        "pct": 51.5,
+        "ci_low": 41.8,
+        "ci_high": 61.1
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 3,
+        "n": 10,
+        "pct": 30.0,
+        "ci_low": 10.8,
+        "ci_high": 60.3
+      },
+      "llms_txt_total": {
+        "k": 32,
+        "n": 99,
+        "pct": 32.3,
+        "ci_low": 23.9,
+        "ci_high": 42.0
+      },
+      "llms_txt_shopify_default": {
+        "k": 19,
+        "n": 99,
+        "pct": 19.2,
+        "ci_low": 12.6,
+        "ci_high": 28.0
+      },
+      "llms_txt_custom": {
+        "k": 13,
+        "n": 99,
+        "pct": 13.1,
+        "ci_low": 7.8,
+        "ci_high": 21.2
+      },
+      "content_signal_any": {
+        "k": 8,
+        "n": 99,
+        "pct": 8.1,
+        "ci_low": 4.2,
+        "ci_high": 15.1
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 4,
+        "n": 8,
+        "pct": 50.0,
+        "ci_low": 21.5,
+        "ci_high": 78.5
+      },
+      "gptbot_blocked": {
+        "k": 6,
+        "n": 99,
+        "pct": 6.1,
+        "ci_low": 2.8,
+        "ci_high": 12.6
+      },
+      "claudebot_blocked": {
+        "k": 7,
+        "n": 99,
+        "pct": 7.1,
+        "ci_low": 3.5,
+        "ci_high": 13.9
+      },
+      "oai_searchbot_blocked": {
+        "k": 0,
+        "n": 99,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.7
+      },
+      "median_tag_wildwuchs": 3
+    },
+    "supplements_health": {
+      "n": 97,
+      "sgtm_any": {
+        "k": 33,
+        "n": 97,
+        "pct": 34.0,
+        "ci_low": 25.4,
+        "ci_high": 43.9
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 26,
+        "n": 97,
+        "pct": 26.8,
+        "ci_low": 19.0,
+        "ci_high": 36.4
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 26,
+        "n": 33,
+        "pct": 78.8,
+        "ci_low": 62.2,
+        "ci_high": 89.3
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 26,
+        "n": 26,
+        "pct": 100.0,
+        "ci_low": 87.1,
+        "ci_high": 100.0
+      },
+      "sgtm_same_origin": {
+        "k": 7,
+        "n": 97,
+        "pct": 7.2,
+        "ci_low": 3.5,
+        "ci_high": 14.2
+      },
+      "gclid_survived": {
+        "k": 93,
+        "n": 97,
+        "pct": 95.9,
+        "ci_low": 89.9,
+        "ci_high": 98.4
+      },
+      "gclid_genuine_stripping": {
+        "k": 3,
+        "n": 97,
+        "pct": 3.1,
+        "ci_low": 1.1,
+        "ci_high": 8.7
+      },
+      "cmp_detected": {
+        "k": 85,
+        "n": 97,
+        "pct": 87.6,
+        "ci_low": 79.6,
+        "ci_high": 92.8
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 25,
+        "n": 85,
+        "pct": 29.4,
+        "ci_low": 20.8,
+        "ci_high": 39.8
+      },
+      "accept_clicked_of_cmp": {
+        "k": 76,
+        "n": 85,
+        "pct": 89.4,
+        "ci_low": 81.1,
+        "ci_high": 94.3
+      },
+      "reject_clicked_of_cmp": {
+        "k": 72,
+        "n": 85,
+        "pct": 84.7,
+        "ci_low": 75.6,
+        "ci_high": 90.8
+      },
+      "tier1_cold": {
+        "k": 39,
+        "n": 97,
+        "pct": 40.2,
+        "ci_low": 31.0,
+        "ci_high": 50.2
+      },
+      "tier2_denied_ping": {
+        "k": 28,
+        "n": 97,
+        "pct": 28.9,
+        "ci_low": 20.8,
+        "ci_high": 38.6
+      },
+      "tier3_loader_only": {
+        "k": 22,
+        "n": 97,
+        "pct": 22.7,
+        "ci_low": 15.5,
+        "ci_high": 32.0
+      },
+      "mobile_full_backdrop": {
+        "k": 41,
+        "n": 97,
+        "pct": 42.3,
+        "ci_low": 32.9,
+        "ci_high": 52.2
+      },
+      "mobile_h1_occluded": {
+        "k": 47,
+        "n": 97,
+        "pct": 48.5,
+        "ci_low": 38.8,
+        "ci_high": 58.3
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 6,
+        "n": 10,
+        "pct": 60.0,
+        "ci_low": 31.3,
+        "ci_high": 83.2
+      },
+      "llms_txt_total": {
+        "k": 48,
+        "n": 97,
+        "pct": 49.5,
+        "ci_low": 39.7,
+        "ci_high": 59.3
+      },
+      "llms_txt_shopify_default": {
+        "k": 27,
+        "n": 97,
+        "pct": 27.8,
+        "ci_low": 19.9,
+        "ci_high": 37.5
+      },
+      "llms_txt_custom": {
+        "k": 21,
+        "n": 97,
+        "pct": 21.6,
+        "ci_low": 14.6,
+        "ci_high": 30.8
+      },
+      "content_signal_any": {
+        "k": 1,
+        "n": 97,
+        "pct": 1.0,
+        "ci_low": 0.2,
+        "ci_high": 5.6
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 0,
+        "n": 1,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 79.3
+      },
+      "gptbot_blocked": {
+        "k": 8,
+        "n": 97,
+        "pct": 8.2,
+        "ci_low": 4.2,
+        "ci_high": 15.4
+      },
+      "claudebot_blocked": {
+        "k": 7,
+        "n": 97,
+        "pct": 7.2,
+        "ci_low": 3.5,
+        "ci_high": 14.2
+      },
+      "oai_searchbot_blocked": {
+        "k": 2,
+        "n": 97,
+        "pct": 2.1,
+        "ci_low": 0.6,
+        "ci_high": 7.2
+      },
+      "median_tag_wildwuchs": 3
+    },
+    "tierbedarf_futter": {
+      "n": 98,
+      "sgtm_any": {
+        "k": 21,
+        "n": 98,
+        "pct": 21.4,
+        "ci_low": 14.5,
+        "ci_high": 30.5
+      },
+      "sgtm_ip_mismatch_all": {
+        "k": 13,
+        "n": 98,
+        "pct": 13.3,
+        "ci_low": 7.9,
+        "ci_high": 21.4
+      },
+      "sgtm_ip_mismatch_of_sgtm": {
+        "k": 13,
+        "n": 21,
+        "pct": 61.9,
+        "ci_low": 40.9,
+        "ci_high": 79.2
+      },
+      "sgtm_ip_mismatch_of_subdomain": {
+        "k": 13,
+        "n": 16,
+        "pct": 81.2,
+        "ci_low": 57.0,
+        "ci_high": 93.4
+      },
+      "sgtm_same_origin": {
+        "k": 5,
+        "n": 98,
+        "pct": 5.1,
+        "ci_low": 2.2,
+        "ci_high": 11.4
+      },
+      "gclid_survived": {
+        "k": 90,
+        "n": 98,
+        "pct": 91.8,
+        "ci_low": 84.7,
+        "ci_high": 95.8
+      },
+      "gclid_genuine_stripping": {
+        "k": 8,
+        "n": 98,
+        "pct": 8.2,
+        "ci_low": 4.2,
+        "ci_high": 15.3
+      },
+      "cmp_detected": {
+        "k": 89,
+        "n": 98,
+        "pct": 90.8,
+        "ci_low": 83.5,
+        "ci_high": 95.1
+      },
+      "first_layer_reject_missing_of_cmp": {
+        "k": 36,
+        "n": 89,
+        "pct": 40.4,
+        "ci_low": 30.9,
+        "ci_high": 50.8
+      },
+      "accept_clicked_of_cmp": {
+        "k": 71,
+        "n": 89,
+        "pct": 79.8,
+        "ci_low": 70.3,
+        "ci_high": 86.8
+      },
+      "reject_clicked_of_cmp": {
+        "k": 68,
+        "n": 89,
+        "pct": 76.4,
+        "ci_low": 66.6,
+        "ci_high": 84.0
+      },
+      "tier1_cold": {
+        "k": 42,
+        "n": 98,
+        "pct": 42.9,
+        "ci_low": 33.5,
+        "ci_high": 52.7
+      },
+      "tier2_denied_ping": {
+        "k": 34,
+        "n": 98,
+        "pct": 34.7,
+        "ci_low": 26.0,
+        "ci_high": 44.5
+      },
+      "tier3_loader_only": {
+        "k": 9,
+        "n": 98,
+        "pct": 9.2,
+        "ci_low": 4.9,
+        "ci_high": 16.5
+      },
+      "mobile_full_backdrop": {
+        "k": 49,
+        "n": 98,
+        "pct": 50.0,
+        "ci_low": 40.3,
+        "ci_high": 59.7
+      },
+      "mobile_h1_occluded": {
+        "k": 52,
+        "n": 98,
+        "pct": 53.1,
+        "ci_low": 43.3,
+        "ci_high": 62.6
+      },
+      "spa_gap_over_50pct_of_spa": {
+        "k": 0,
+        "n": 4,
+        "pct": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 49.0
+      },
+      "llms_txt_total": {
+        "k": 36,
+        "n": 98,
+        "pct": 36.7,
+        "ci_low": 27.9,
+        "ci_high": 46.6
+      },
+      "llms_txt_shopify_default": {
+        "k": 17,
+        "n": 98,
+        "pct": 17.3,
+        "ci_low": 11.1,
+        "ci_high": 26.0
+      },
+      "llms_txt_custom": {
+        "k": 19,
+        "n": 98,
+        "pct": 19.4,
+        "ci_low": 12.8,
+        "ci_high": 28.3
+      },
+      "content_signal_any": {
+        "k": 3,
+        "n": 98,
+        "pct": 3.1,
+        "ci_low": 1.0,
+        "ci_high": 8.6
+      },
+      "content_signal_conflict_of_cs": {
+        "k": 3,
+        "n": 3,
+        "pct": 100.0,
+        "ci_low": 43.9,
+        "ci_high": 100.0
+      },
+      "gptbot_blocked": {
+        "k": 5,
+        "n": 98,
+        "pct": 5.1,
+        "ci_low": 2.2,
+        "ci_high": 11.4
+      },
+      "claudebot_blocked": {
+        "k": 4,
+        "n": 98,
+        "pct": 4.1,
+        "ci_low": 1.6,
+        "ci_high": 10.0
+      },
+      "oai_searchbot_blocked": {
+        "k": 1,
+        "n": 98,
+        "pct": 1.0,
+        "ci_low": 0.2,
+        "ci_high": 5.6
+      },
+      "median_tag_wildwuchs": 3
+    }
+  },
+  "by_cms_platform_n_ge_25": [
+    {
+      "cms": "unknown",
+      "n": 224,
+      "tier1_cold_k": 57,
+      "tier1_cold_pct": 25.4,
+      "tier1_cold_ci95_pct": [
+        20.2,
+        31.5
+      ],
+      "sgtm_k": 43,
+      "sgtm_pct": 19.2,
+      "sgtm_subdomain_ip_mismatch_k": 30
+    },
+    {
+      "cms": "shopify",
+      "n": 143,
+      "tier1_cold_k": 89,
+      "tier1_cold_pct": 62.2,
+      "tier1_cold_ci95_pct": [
+        54.1,
+        69.8
+      ],
+      "sgtm_k": 24,
+      "sgtm_pct": 16.8,
+      "sgtm_subdomain_ip_mismatch_k": 23
+    },
+    {
+      "cms": "shopware",
+      "n": 125,
+      "tier1_cold_k": 34,
+      "tier1_cold_pct": 27.2,
+      "tier1_cold_ci95_pct": [
+        20.2,
+        35.6
+      ],
+      "sgtm_k": 27,
+      "sgtm_pct": 21.6,
+      "sgtm_subdomain_ip_mismatch_k": 20
+    },
+    {
+      "cms": "wordpress",
+      "n": 116,
+      "tier1_cold_k": 35,
+      "tier1_cold_pct": 30.2,
+      "tier1_cold_ci95_pct": [
+        22.6,
+        39.1
+      ],
+      "sgtm_k": 15,
+      "sgtm_pct": 12.9,
+      "sgtm_subdomain_ip_mismatch_k": 12
+    },
+    {
+      "cms": "woocommerce",
+      "n": 55,
+      "tier1_cold_k": 16,
+      "tier1_cold_pct": 29.1,
+      "tier1_cold_ci95_pct": [
+        18.8,
+        42.1
+      ],
+      "sgtm_k": 7,
+      "sgtm_pct": 12.7,
+      "sgtm_subdomain_ip_mismatch_k": 6
+    },
+    {
+      "cms": "magento",
+      "n": 53,
+      "tier1_cold_k": 22,
+      "tier1_cold_pct": 41.5,
+      "tier1_cold_ci95_pct": [
+        29.3,
+        54.9
+      ],
+      "sgtm_k": 20,
+      "sgtm_pct": 37.7,
+      "sgtm_subdomain_ip_mismatch_k": 16
+    },
+    {
+      "cms": "nextjs",
+      "n": 45,
+      "tier1_cold_k": 10,
+      "tier1_cold_pct": 22.2,
+      "tier1_cold_ci95_pct": [
+        12.5,
+        36.3
+      ],
+      "sgtm_k": 11,
+      "sgtm_pct": 24.4,
+      "sgtm_subdomain_ip_mismatch_k": 4
+    },
+    {
+      "cms": "typo3",
+      "n": 34,
+      "tier1_cold_k": 3,
+      "tier1_cold_pct": 8.8,
+      "tier1_cold_ci95_pct": [
+        3.0,
+        23.0
+      ],
+      "sgtm_k": 2,
+      "sgtm_pct": 5.9,
+      "sgtm_subdomain_ip_mismatch_k": 1
+    },
+    {
+      "cms": "jtl_shop",
+      "n": 26,
+      "tier1_cold_k": 13,
+      "tier1_cold_pct": 50.0,
+      "tier1_cold_ci95_pct": [
+        32.1,
+        67.9
+      ],
+      "sgtm_k": 4,
+      "sgtm_pct": 15.4,
+      "sgtm_subdomain_ip_mismatch_k": 2
+    }
+  ],
+  "by_cmp_vendor_n_ge_30": [
+    {
+      "cmp_vendor": "unidentified",
+      "n": 214,
+      "tier1_cold_k": 66,
+      "tier1_cold_pct": 30.8,
+      "tier1_cold_ci95_pct": [
+        25.0,
+        37.3
+      ],
+      "first_layer_reject_missing_k": 87,
+      "first_layer_reject_missing_pct": 40.7
+    },
+    {
+      "cmp_vendor": "usercentrics",
+      "n": 123,
+      "tier1_cold_k": 27,
+      "tier1_cold_pct": 22.0,
+      "tier1_cold_ci95_pct": [
+        15.5,
+        30.1
+      ],
+      "first_layer_reject_missing_k": 39,
+      "first_layer_reject_missing_pct": 31.7
+    },
+    {
+      "cmp_vendor": "cookiebot",
+      "n": 116,
+      "tier1_cold_k": 53,
+      "tier1_cold_pct": 45.7,
+      "tier1_cold_ci95_pct": [
+        36.9,
+        54.7
+      ],
+      "first_layer_reject_missing_k": 31,
+      "first_layer_reject_missing_pct": 26.7
+    },
+    {
+      "cmp_vendor": "pandectes",
+      "n": 59,
+      "tier1_cold_k": 38,
+      "tier1_cold_pct": 64.4,
+      "tier1_cold_ci95_pct": [
+        51.7,
+        75.4
+      ],
+      "first_layer_reject_missing_k": 23,
+      "first_layer_reject_missing_pct": 39.0
+    },
+    {
+      "cmp_vendor": "borlabs",
+      "n": 51,
+      "tier1_cold_k": 3,
+      "tier1_cold_pct": 5.9,
+      "tier1_cold_ci95_pct": [
+        2.0,
+        15.9
+      ],
+      "first_layer_reject_missing_k": 11,
+      "first_layer_reject_missing_pct": 21.6
+    },
+    {
+      "cmp_vendor": "onetrust",
+      "n": 44,
+      "tier1_cold_k": 16,
+      "tier1_cold_pct": 36.4,
+      "tier1_cold_ci95_pct": [
+        23.8,
+        51.1
+      ],
+      "first_layer_reject_missing_k": 11,
+      "first_layer_reject_missing_pct": 25.0
+    },
+    {
+      "cmp_vendor": "shopware_cookie",
+      "n": 42,
+      "tier1_cold_k": 12,
+      "tier1_cold_pct": 28.6,
+      "tier1_cold_ci95_pct": [
+        17.2,
+        43.6
+      ],
+      "first_layer_reject_missing_k": 14,
+      "first_layer_reject_missing_pct": 33.3
+    },
+    {
+      "cmp_vendor": "consentmanager",
+      "n": 39,
+      "tier1_cold_k": 16,
+      "tier1_cold_pct": 41.0,
+      "tier1_cold_ci95_pct": [
+        27.1,
+        56.6
+      ],
+      "first_layer_reject_missing_k": 16,
+      "first_layer_reject_missing_pct": 41.0
+    },
+    {
+      "cmp_vendor": "ccm19",
+      "n": 36,
+      "tier1_cold_k": 2,
+      "tier1_cold_pct": 5.6,
+      "tier1_cold_ci95_pct": [
+        1.5,
+        18.1
+      ],
+      "first_layer_reject_missing_k": 1,
+      "first_layer_reject_missing_pct": 2.8
+    },
+    {
+      "cmp_vendor": "shopify_privacy",
+      "n": 32,
+      "tier1_cold_k": 17,
+      "tier1_cold_pct": 53.1,
+      "tier1_cold_ci95_pct": [
+        36.4,
+        69.1
+      ],
+      "first_layer_reject_missing_k": 1,
+      "first_layer_reject_missing_pct": 3.1
+    }
+  ],
+  "cold_load_consent_mode_gcd_n440": {
+    "n_with_cold_gcd": 440,
+    "default_denied_k": 342,
+    "default_denied_pct": 77.7,
+    "no_consent_mode_k": 60,
+    "no_consent_mode_pct": 13.6,
+    "default_granted_k": 31,
+    "default_granted_pct": 7.0,
+    "no_default_set_k": 7,
+    "no_default_set_pct": 1.6
+  },
+  "post_reject_audit_n692": {
+    "explicit_reject_all_n": 625,
+    "explicit_reject_g111_or_g101_k": 9,
+    "explicit_reject_new_ad_cookies_k": 17,
+    "explicit_reject_combined_violations_k": 21,
+    "explicit_reject_combined_pct": 3.4,
+    "explicit_reject_additional_matomo_pk_id_k": 3,
+    "layer2_save_buttons_n": 67,
+    "layer2_save_g111_or_g101_k": 13,
+    "layer2_save_new_ad_cookies_k": 15,
+    "layer2_save_combined_violations_k": 16,
+    "layer2_save_combined_pct": 23.9
+  },
+  "ad_volume_quartiles_n972": {
+    "sgtm_by_quartile_all_972": [
+      {
+        "quartile": "Q1 (1-9 Ads)",
+        "n": 243,
+        "sgtm_k": 15,
+        "sgtm_pct": 6.2
+      },
+      {
+        "quartile": "Q2 (9-34 Ads)",
+        "n": 243,
+        "sgtm_k": 30,
+        "sgtm_pct": 12.3
+      },
+      {
+        "quartile": "Q3 (35-200 Ads)",
+        "n": 243,
+        "sgtm_k": 58,
+        "sgtm_pct": 23.9
+      },
+      {
+        "quartile": "Q4 (>200 Ads)",
+        "n": 243,
+        "sgtm_k": 98,
+        "sgtm_pct": 40.3
+      }
+    ],
+    "accept_ok_or_no_cmp_n841": [
+      {
+        "quartile": "Q1 (1-10 Ads)",
+        "n": 210,
+        "sgtm_pct": 7.1,
+        "enhanced_conv_pct": 13.3,
+        "no_google_tag_homepage_pct": 18.6
+      },
+      {
+        "quartile": "Q2 (10-35 Ads)",
+        "n": 210,
+        "sgtm_pct": 12.4,
+        "enhanced_conv_pct": 26.2,
+        "no_google_tag_homepage_pct": 8.6
+      },
+      {
+        "quartile": "Q3 (35-200 Ads)",
+        "n": 210,
+        "sgtm_pct": 26.2,
+        "enhanced_conv_pct": 31.4,
+        "no_google_tag_homepage_pct": 9.0
+      },
+      {
+        "quartile": "Q4 (>200 Ads)",
+        "n": 211,
+        "sgtm_pct": 39.8,
+        "enhanced_conv_pct": 32.2,
+        "no_google_tag_homepage_pct": 10.0
+      }
+    ]
+  },
+  "crux_mobile_ttfb_n823": {
+    "n": 823,
+    "median_ms": 707,
+    "over_800ms_k": 361,
+    "over_800ms_pct": 43.9
+  },
+  "signal_recovery_and_ai_raw_html_n972": {
+    "enhanced_conversions_k": 244,
+    "enhanced_conversions_pct": 25.1,
+    "meta_sites_n": 414,
+    "meta_event_id_dedup_k": 121,
+    "meta_event_id_dedup_pct": 29.2,
+    "raw_html_missing_h1_k": 257,
+    "raw_html_missing_h1_pct": 26.4,
+    "raw_html_jsonld_present_k": 628,
+    "raw_html_jsonld_present_pct": 64.6,
+    "tdm_optout_header_or_meta_k": 0,
+    "tdmrep_json_present_k": 1
+  },
+  "exploratory_tag_wildwuchs_crux_n972": {
+    "inp_p75_ms": {
+      "n": 806,
+      "spearman_rho": 0.31,
+      "p_value": 0.0,
+      "partial_rho_ctrl_etv_size_seg_cms": 0.21,
+      "partial_p_value": 0.0
+    },
+    "lcp_p75_ms": {
+      "n": 832,
+      "spearman_rho": 0.082,
+      "p_value": 0.01757,
+      "partial_rho_ctrl_etv_size_seg_cms": 0.108,
+      "partial_p_value": 0.00173
+    }
+  },
+  "qa_validation": {
+    "har_dns_sample_50": {
+      "tier1_cold_load": {
+        "tp": 11,
+        "fp": 0,
+        "tn": 39,
+        "fn": 0,
+        "precision_pct": 100.0,
+        "ci95_low_pct": 74.1,
+        "ci95_high_pct": 100.0
+      },
+      "sgtm_any": {
+        "tp": 12,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision_pct": 100.0,
+        "ci95_low_pct": 75.8,
+        "ci95_high_pct": 100.0
+      },
+      "sgtm_ip_mismatch": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 44,
+        "fn": 0,
+        "precision_pct": 100.0,
+        "ci95_low_pct": 61.0,
+        "ci95_high_pct": 100.0
+      }
+    },
+    "mobile_screenshots_sample_50": {
+      "audit_date": "2026-12-04",
+      "sample_seed": "20261203:mobile_qa_50",
+      "sample_design": "Stratified random sample, 5 clean domains per industry across all 10 industries (n = 50)",
+      "mobile_banner_visible": {
+        "n": 50,
+        "tp": 28,
+        "fp": 0,
+        "tn": 7,
+        "fn": 15,
+        "precision_pct": 100.0,
+        "precision_ci95_pct": [
+          87.9,
+          100.0
+        ],
+        "recall_pct": 65.1,
+        "note": "False negatives stem from Shadow-DOM / custom overlays without standard selectors, making the reported banner rate a conservative lower bound."
+      },
+      "mobile_h1_occluded": {
+        "n": 50,
+        "tp": 21,
+        "fp": 2,
+        "tn": 17,
+        "fn": 10,
+        "precision_pct": 91.3,
+        "precision_ci95_pct": [
+          73.2,
+          97.6
+        ],
+        "recall_pct": 67.7,
+        "note": "2 false positives (transparent full-width wrapper / low-positioned bar); 10 false negatives (missed Shadow-DOM/full-screen overlays). Reported 52.1% is a conservative lower bound."
+      }
+    }
+  },
+  "cold_load_exclusive_tiers": {
+    "definition": "Disjunkte Zuordnung nach staerkstem Cold-Load-Signal (Summe = 100 %)",
+    "overall_n972": {
+      "tier1_tracking": {
+        "k": 325,
+        "n": 972,
+        "pct": 33.4,
+        "cookies_k": 225,
+        "network_beacons_only_k": 100
+      },
+      "tier2_denied_ping_only": {
+        "k": 181,
+        "n": 972,
+        "pct": 18.6,
+        "marginal_any_denied_ping_k": 288,
+        "overlap_with_tier1_k": 107
+      },
+      "tier3_loader_only": {
+        "k": 144,
+        "n": 972,
+        "pct": 14.8,
+        "marginal_any_loader_k": 177,
+        "overlap_with_tier2_k": 33
+      },
+      "none": {
+        "k": 322,
+        "n": 972,
+        "pct": 33.1
+      }
+    },
+    "ecommerce_n492": {
+      "tier1_tracking": {
+        "k": 194,
+        "n": 492,
+        "pct": 39.4
+      },
+      "tier2_denied_ping_only": {
+        "k": 100,
+        "n": 492,
+        "pct": 20.3
+      },
+      "tier3_loader_only": {
+        "k": 71,
+        "n": 492,
+        "pct": 14.4
+      },
+      "none": {
+        "k": 127,
+        "n": 492,
+        "pct": 25.8
+      }
+    },
+    "b2b_n480": {
+      "tier1_tracking": {
+        "k": 131,
+        "n": 480,
+        "pct": 27.3
+      },
+      "tier2_denied_ping_only": {
+        "k": 81,
+        "n": 480,
+        "pct": 16.9
+      },
+      "tier3_loader_only": {
+        "k": 73,
+        "n": 480,
+        "pct": 15.2
+      },
+      "none": {
+        "k": 195,
+        "n": 480,
+        "pct": 40.6
+      }
+    }
+  },
+  "sgtm_vs_non_sgtm_cold_load": {
+    "with_sgtm": {
+      "n": 201,
+      "tier1_k": 70,
+      "tier1_pct": 34.8,
+      "cold_cookies_k": 49,
+      "cold_cookies_pct": 24.4
+    },
+    "without_sgtm": {
+      "n": 771,
+      "tier1_k": 255,
+      "tier1_pct": 33.1,
+      "cold_cookies_k": 176,
+      "cold_cookies_pct": 22.8
+    }
+  },
+  "anonymized_analysis_csv": "/downloads/studie-2026/analyse-datensatz-studie-2026-v1.0.csv",
+  "doi": "https://doi.org/10.5281/zenodo.24899638",
+  "author_orcid": "https://orcid.org/0009-0006-9464-7842",
+  "report_number": "FW-TR-2026-01",
+  "report_title_en": "Tracking, Consent, Mobile UX, and AI Crawlers on 972 Google Ads Advertiser Websites in Germany",
+  "report_version": "1.0",
+  "report_notes_en": {
+    "scope": "The original numerical results below are unchanged. The report gives additional analyses on pages 18, 22, 23 and 30. See the report for differences in adjustment methods.",
+    "mobile_h1_occluded": "Legacy key for full-screen backdrop or heading obstruction. Of 506 flags, 217 were backdrop cases without a detected H1 in view.",
+    "anonymized_analysis_csv": "Legacy key for the de-identified export. No formal anonymity guarantee is made.",
+    "citation_de": "The German citation identifies the German web edition. Use citation_en for the technical report."
+  }
+}
