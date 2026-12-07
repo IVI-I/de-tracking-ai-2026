@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this dataset, codebook, or replication script, please cite the technical report below."
+type: dataset
+title: "Tracking, Consent, Mobile UX, and AI Crawlers on 972 Google Ads Advertiser Websites in Germany (Replication Package)"
+version: "1.0.0"
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.24899638"
+url: "https://github.com/IVI-I/de-tracking-ai-2026"
+repository-code: "https://github.com/IVI-I/de-tracking-ai-2026"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Huber"
+    given-names: "Matthias"
+    affiliation: "flipworks"
+    orcid: "https://orcid.org/0009-0006-9464-7842"
+    website: "https://flipworks.de"
+keywords:
+  - web-measurement
+  - consent-management
+  - google-consent-mode-v2
+  - server-side-tracking
+  - gdpr
+  - crux
+  - ai-crawlers
+  - robots-txt
+  - llms-txt
+  - ietf-aipref
+preferred-citation:
+  type: report
+  title: "Tracking, consent, mobile UX, and AI crawlers on 972 Google Ads advertiser websites in Germany"
+  authors:
+    - family-names: "Huber"
+      given-names: "Matthias"
+      affiliation: "flipworks"
+      orcid: "https://orcid.org/0009-0006-9464-7842"
+  institution:
+    name: "flipworks"
+  number: "FW-TR-2026-01"
+  version: "1.0"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.24899638"
+  url: "https://doi.org/10.5281/zenodo.24899638"
