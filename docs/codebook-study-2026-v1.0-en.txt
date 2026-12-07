@@ -1,0 +1,172 @@
+# Public Methodology Codebook & Data Dictionary · Version 1.0
+
+**Study:** Tracking, Consent, Mobile UX, and AI Crawlers on 972 Google Ads Advertiser Websites in Germany  
+**Author:** Matthias Huber, flipworks · https://orcid.org/0009-0006-9464-7842  
+**Technical report:** FW-TR-2026-01 · https://doi.org/10.5281/zenodo.24899638  
+**English study:** https://flipworks.de/en/insights/tracking-consent-ai-study-2026/  
+**German original:** https://flipworks.de/insights/tracking-consent-ai-studie-2026/  
+**Edition:** December 2026 (`v1.0`, published `2026-12-05`)  
+**License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`) · https://creativecommons.org/licenses/by/4.0/  
+**Recommended citation:** Huber, M. (2026). Tracking, consent, mobile UX, and AI crawlers on 972 Google Ads advertiser websites in Germany (Technical Report No. FW-TR-2026-01, Version 1.0). flipworks. https://doi.org/10.5281/zenodo.24899638
+
+**Funding:** flipworks funded this study from its own resources and received no external funding.
+
+---
+
+## 1. Population & Sampling Frame
+
+- **Target population:** Companies actively running Google Ads in Germany across ten predefined industries (five e-commerce categories mapped to Google Product Taxonomy, five B2B categories mapped to Germany's WZ 2025 industry classification).
+- **Industries (100 sampled domains each, total n = 1,000):**
+  - *E-commerce:* Fashion & Footwear (`mode_schuhe`), Furniture & Home (`moebel_wohnen`), Supplements & Health (`supplements_health`), Pet Supplies & Food (`tierbedarf_futter`), Coffee, Wine & Gourmet Food (`kaffee_wein_feinkost`).
+  - *B2B:* B2B SaaS & Software (`b2b_saas`), IT Services & Cybersecurity (`it_systemhaus_cyber`), Logistics & Material Handling (`logistik_foerdertechnik`), Office, Interiors & Signage (`buero_objekt_werbetechnik`), Industrial & Manufacturing (`industrie_fertigung`).
+- **Verification:** Active advertisers were collected across multi-regional German desktop and mobile SERP waves (Hamburg, Munich, Cologne, Berlin) plus paid-domain pools, selected via seed-fixed round-robin random sampling (`Seed 20261203`), and verified against the Google Ads Transparency Center (active German ads in the preceding 30 days) without ever clicking an ad.
+- **Company location (`de_entity_status`, n = 972):** 783 confirmed German entities, 121 likely German entities, 68 foreign or unclear entities (all 972 run verified active Google Ads targeting Germany).
+- **Exclusions:** Marketplaces, price-comparison portals, directories, lead brokers, news media, public authorities, and mail-order pharmacies were excluded prior to sampling. Multi-brand corporate groups were deduplicated at the parent-company level.
+- **Drop-out & final base:** 28 exclusions (`2.8%`) due to 8 network failures, 3 explicit browser WAF challenges, and 17 HTTP error responses (`>= 400`). The final sample comprises **`n = 972`** evaluable homepages (`492` e-commerce, `480` B2B); metric-specific analyses use the eligible subset based on feature presence and data availability (e.g., `n = 844` detected CMPs, `n = 806` CrUX Mobile INP, `n = 823` CrUX Mobile TTFB, `n = 685` visible mobile banners, `n = 155` sGTM subdomains).
+- **Calibration separation:** `0%` overlap between the 122 pre-crawl calibration domains and the 1,000 main-study domains.
+
+---
+
+## 2. Measurement Protocol (3-State Browser Audit & Auxiliary Signals)
+
+The December 3–4, 2026 audit used Chromium 159.0.8154.6 from Germany. The three observations below were conditional on the controls available. The initial and rejection states shared a browser context. See report pages 8 and 28 for the limits of the observation window, synthetic campaign probes and possible side effects.
+
+1. **Cold Load (`1440×900` & `390×844`):** Initial page load without any interaction with the consent banner.
+2. **Post-Reject:** After automated click on the reject / essential-only button in the same context. Only an explicitly labeled reject or essential-only button counts as layer-1 reject (not a "Save" button next to toggles). Explicit reject buttons (`n = 625`) and layer-2 save buttons such as "Save settings" (`n = 67`) are reported separately.
+3. **Post-Accept:** After a full context reset (clean browser profile without cookies or storage) and clicking "Accept all".
+
+### Mutually Exclusive Cold-Load Tiers (Highest Observed Signal, Sum = 100%)
+
+Every homepage is assigned exclusively to the highest signal tier observed before the first click:
+
+- **Tier 1 (Tracking cookies or qualifying requests before a choice · 325 / 33.4%):** Either documented tracking cookies set before clicking (`225` websites, e.g., `_ga`, `_gcl_au`, `_fbp`, `_clck`/`_clsk`) or direct marketing / session-recording beacons without a consent-denied flag (`100` additional sites without detected tracking cookies, with overlapping vendor counts including Clarity `46`, Google without denied signal `21`, HubSpot `13`, LinkedIn `12`, Microsoft UET `12`, Meta `7`).
+- **Tier 2 (Consent Mode denied ping only · 181 / 18.6%):** Cookieless denied pings (Google `G100` / `gcd` denied, Microsoft UET `asc=D`) **without** any Tier 1 hit. *(Marginal total across all 972 sites with at least one denied ping: `288` / `29.6%`, because `107` sites also fire Tier 1 signals.)*
+- **Tier 3 (Third-party script loaders only · 144 / 14.8%):** Plain `.js` script loaders without a Tier 1 or Tier 2 signal. *(Marginal total: `177` / `18.2%`, including `33` that also emit a denied ping.)*
+- **None of these signals (322 / 33.1%):** No Tier 1 tracking, no denied ping, and no third-party marketing tag loader on initial load.
+
+### Additional Measurement Dimensions
+
+- **Consent Mode v2 (`gcd`):** Decoding of Google's `gcd` parameter strictly during **Cold Load** (`n = 440` websites carrying a cold-load `gcd`), avoiding distortion from post-accept page reloads or Basic Consent Mode (`342` Default = Denied, `31` Default = Granted, `60` no active Consent Mode signal, `7` `no_default_set`). Parameter interpretation follows Markus Baersch (2024), https://www.simoahava.com/analytics/consent-mode-v2-google-tags/.
+- **Server-side tracking and WebKit:** The DNS comparison uses IPv4 /16 and IPv6 /64 prefix lengths. An IP mismatch is a proxy for possible exposure to a cookie lifetime cap. The study measured headers, including 400-day FPID lifetimes requested by servers. It did not measure persistence over seven days. See https://webkit.org/blog/15697/private-browsing-2-0/.
+- **GCLID Redirect Survival (`n = 972`):** Synthetic `?gclid=` parameter check across redirect chains: `926` preserved (`95.3%`), `42` verified stripping (`4.3%`: `37` same-domain HTTP redirect, `2` cross-domain HTTP redirect, `3` client-side JS stripping), `4` separate GCLID test request failed with HTTP error or WAF block (`0.4%`).
+- **Mobile Geometry (`390×844`) & Google CrUX:** Banner viewport coverage %, full-screen backdrop blocking, above-the-fold H1 occlusion, and official 28-day origin-level Google CrUX Mobile p75 field metrics (`LCP`, `INP`, `CLS`, `TTFB`; Chrome users; reported medians are medians of origin-level p75 values). Note that CrUX TTFB combines redirects, DNS/TLS setup, and server response time. The exact CrUX collection dates were not retained. The mobile flag includes both full-screen backdrops and detected heading obstructions.
+- **AI Crawlers & Standards:** Declared `robots.txt` policies (`GPTBot`, `ClaudeBot`, `OAI-SearchBot`, Cloudflare `Content-Signal` including RFC 9309 multi-group check, IETF `Content-Usage`), `/llms.txt` (cleaned of 30 HTML soft 404s, with Shopify default template detection), EU TDM opt-outs (Germany's § 44b UrhG / EU DSM Directive Art. 4: HTTP header, meta tag, `/.well-known/tdmrep.json`), raw-HTML vs. JS content gap (`H1`, Schema.org JSON-LD, visible main-text word count). Note: HTTP responses to bot User-Agent headers sent from an unverified measurement IP are deliberately not reported as verified crawler blocks, because Cloudflare and other WAFs reject spoofed Verified-Bot User-Agents failing reverse-DNS or published IP-range checks.
+
+---
+
+## 3. Implemented four-pillar scoring rules (0–100)
+
+The pre-crawl codebook identified four domains and six pairwise comparisons. It did not document all final weights. The following rules describe implementation. Clamp results to [0, 100]. See report pages 21–22 and 30 for departures from the plan, adjustments and sensitivity analyses.
+
+1. **Pillar 1 · Tracking Architecture (`pillar_1_tracking_score`):**
+   - Base: `50`
+   - `+35` for `same_origin_proxy_or_gtg` or `subdomain_ip_match`
+   - `-25` for `subdomain_ip_mismatch_7d_cap`
+   - `+15` for `gclid_survived_redirect == true`, or `-25` for `gclid_survived_redirect == false`. Four inconclusive probes also received the deduction. Table 14 excludes them in a sensitivity check.
+2. **Pillar 2 · Consent Hygiene (`pillar_2_consent_score`):**
+   - Base: `100` *(Tier 2 denied pings and Tier 3 loaders intentionally carry zero penalty)*
+   - `-35` for unconsented full Google hit without denied flag (`unconsented_full_google_hit_before_consent`)
+   - `-30` for any other Tier 1 cold-load tracking without a full Google hit
+   - `-20` for cold-load tracking cookies set (`cold_tracking_cookies_set`)
+   - `-15` for non-Google ad platforms firing on cold load (`cold_non_google_ad_platforms`)
+   - `-25` for forensically confirmed `broken_consent_after_accept_verified` (`18` of `713` accepted CMPs; the `11` false positives discarded during verification are excluded from the score)
+   - `-10` for `first_layer_reject_missing` (only when a CMP is detected; `0` penalty without a CMP)
+3. **Pillar 3 · Mobile Landing Hygiene (`pillar_3_mobile_score`):**
+   - Start at 100 and subtract mobile_effective_block_pct. A full-screen blocking backdrop gives 100% coverage and a base score of zero.
+   - Subtract another 15 when the combined mobile flag is set. The legacy field name is mobile_h1_occluded.
+4. **Pillar 4 · AI Accessibility & Raw HTML (`pillar_4_ai_score`):**
+   - Base: `100` *(`/llms.txt` and `aipref`/TDM signals are intentionally excluded)*
+   - `-35` if `OAI-SearchBot` is blocked in `robots.txt`
+   - `-20` if `ClaudeBot` is blocked in `robots.txt`
+   - `-30` if the JS main-content gap is `>= 50%` (`js_main_content_gap_pct >= 50`)
+   - `-15` if Schema.org structured markup is absent
+
+---
+
+## 4. Statistical Methods, QA Verification & Open Analysis Dataset
+
+- **Confidence intervals:** 95% Wilson intervals (`z = 1.959964`) for binary proportions. The report uses Newcombe method 10 for the difference in Figure 1 and 10,000 industry-stratified bootstrap replicates for the unadjusted correlations in Figure 9.
+- **Cross-score associations:** Use midranks for each score and for ordered footprint tier. Table 14 correlates residuals from separate ordinary least squares regressions of each ranked score on an intercept and ranked footprint tier. The original JSON partial_rho fields use a different adjustment and are retained as originally reported.
+- **Tag vendors and mobile performance:** Report pages 18 and 30 specify a separate exploratory model with log(1 + estimated traffic), tier, segment and eight CMS indicators. The report estimates are +0.215 for INP and +0.117 for LCP. The original JSON estimates are +0.210 and +0.108. The public CSV lacks the exact times and traffic input needed for the report model.
+- **Post-crawl QA checks:**
+  - Stratified `n = 50` HAR/DNS audit (`5` domains per industry): `100.0%` precision for Tier 1 Cold Load (`11 TP, 0 FP`, 95% CI `74.1–100.0%`), sGTM detection (`12 TP, 0 FP`, `75.8–100.0%`), and sGTM IP mismatch (`6 TP, 0 FP`, `61.0–100.0%`).
+  - The mobile review covered 50 screenshots, five per industry. Visible banner precision was 100.0% (28 TP, 0 FP, 7 TN, 15 FN), with recall 65.1% (95% Wilson interval 50.2–77.6%). Combined mobile flag precision was 91.3% (21 TP, 2 FP, 17 TN, 10 FN), with recall 67.7% (50.1–81.4%). These checks do not establish a lower bound or validate the narrower H1 rule.
+  - `100%` exhaustive verification for Broken Consent after Accept (`29` automated hits -> `18` verified, `11` false positives removed), Post-Reject tracking (`625` explicit reject clicks with `21` ad/GA hits plus `3` Matomo `_pk_id`, and `67` layer-2 save buttons with `16` hits; every clicked button text, selector, GCS state, and new cookie individually reviewed), GCLID redirect loss (`42/42` verified), and `Content-Signal` / `Content-Usage` (`44/44` checked against raw `robots.txt`).
+- **Composite indicators:** Tier 1 activity, no explicit first-layer reject on a detected banner, subdomain IP mismatch, verified click-ID loss and the combined mobile flag. Of 972 homepages, 775 (79.7%) had at least one and 382 (39.3%) had two or more. Excluding mobile gives 563 (57.9%). Of the 212 mobile-only sites, 129 had a detected H1 in view and 83 did not. Requiring a detected heading gives 692 (71.2%). The narrower rule uses an internal field. The interactive self-check replaces click-ID loss with five or more tag vendors. See page 23.
+
+---
+
+## 5. Privacy, De-Identification & Version History
+
+The public analysis file omits direct identifiers, exact traffic and ad counts, raw URLs and exact CrUX times. Grouped CrUX values reduce the precision of possible matches. Of 972 rows, 964 are unique on the 42 non-ID fields. This observation does not demonstrate a match to any particular company. No guarantee of anonymity or protection against linkage is made. Network traces and original screenshots are excluded. The released INP bands yield a vendor-count correlation of +0.296, compared with +0.310 using exact measurements.
+
+- **`v1.0` (2026-12-05):** Initial release across `n = 972` validated Google Ads advertisers active in Germany under `CC BY 4.0`, including mutually exclusive cold-load tiers, full score formulas, de-identified 972-row × 43-column analysis CSV (with coarsened CrUX classes and raw `mobile_banner_coverage_pct`), complete data dictionary, `n = 50` HAR/DNS & `n = 50` mobile screenshot QA, and exhaustive post-reject verification.
+
+---
+
+## 6. Data Dictionary (`analyse-datensatz-studie-2026-v1.0.csv`, 972 rows × 43 columns)
+
+All rows are randomly ordered (`FW001–FW972`, Seed `20261203:anon_csv_v1`). Binary flags use `1` = present/true, `0` = absent/false. Empty cells in `crux_*` and `ads_rank_quartile_n841` denote missing/not-applicable values (never imputed).
+
+**Important reproducibility note for CMP vendor tables:** To reproduce published CMP vendor shares and Tier 1 rates (`n = 844`, e.g., `CCM19 5.6% = 2/36`), always filter **`cmp_detected = 1`** first. In the dataset, `214` rows have `cmp_detected = 1` with `cmp_group = none` (detected consent banners that did not match a major named vendor signature), while `16` rows have `cmp_detected = 0` with a non-`none` `cmp_group` value (passive CMP script footprint detected without an active banner).
+
+| # | Column | Type | Values / Range | Definition |
+|---:|---|---|---|---|
+| 1 | `record_id` | string | `FW001`–`FW972` | Randomized de-identified record ID |
+| 2 | `segment` | string | `b2b_anfrage`, `ecommerce` | Business segment (`b2b_anfrage` = B2B / Lead-Gen; `ecommerce` = E-Commerce) |
+| 3 | `industry` | string | 10 codes (see mapping below) | Industry stratum (German slug; English mapping in table below) |
+| 4 | `digital_size_bucket` | string | `small_digital_footprint`, `mid_digital_footprint`, `large_digital_footprint` | Digital footprint tier based on organic visibility, active ad count, and CrUX presence |
+| 5 | `ads_volume_class` | string | `1_9_ads`, `10_49_ads`, `50_199_ads`, `200_plus_ads` | Fixed band of active Google Ads in the Transparency Center |
+| 6 | `ads_rank_quartile_n972` | string | `Q1`, `Q2`, `Q3`, `Q4` | Equal-size rank quartiles (`n = 243` each) across all `972` websites (`Q1` 1–9, `Q2` 9–34, `Q3` 35–200, `Q4` >200 ads) |
+| 7 | `accept_ok_or_no_cmp` | binary | `0`, `1` | `1` if post-accept click succeeded or no CMP was detected (`n = 841`); `0` otherwise (`n = 131`) |
+| 8 | `ads_rank_quartile_n841` | string | `Q1`–`Q4` or empty | Equal-size rank quartiles (`210/210/210/211`) within the `n = 841` subset (`Q1` 1–10, `Q2` 10–35, `Q3` 35–200, `Q4` >200 ads); empty when `accept_ok_or_no_cmp = 0` |
+| 9 | `de_entity_status` | string | `confirmed_de_entity`, `likely_de_entity`, `foreign_or_unclear` | Automated German legal-entity classification (all 972 target DE ads) |
+| 10 | `cms_group` | string | `shopify`, `shopware`, `wordpress`, `woocommerce`, `typo3`, `magento`, `jtl_shop`, `nextjs`, `nuxt`, `other_cms`, `unknown` | Detected CMS or commerce platform (`n < 20` grouped into `other_cms`) |
+| 11 | `cmp_detected` | binary | `0`, `1` | `1` if an active consent banner/CMP was detected (`n = 844`), `0` otherwise (`n = 128`) |
+| 12 | `cmp_group` | string | `usercentrics`, `cookiebot`, `pandectes`, `borlabs`, `onetrust`, `shopware_cookie`, `consentmanager`, `ccm19`, `shopify_privacy`, `cookiefirst`, `other_cmp`, `none` | Detected CMP vendor signature. When `cmp_detected = 1`, `none` denotes the `214` detected unidentified/custom banners. Because `16` sites with `cmp_detected = 0` carry a passive CMP footprint, filter `cmp_detected = 1` before computing CMP vendor metrics |
+| 13 | `first_layer_reject_missing` | binary | `0`, `1` | `1` if a detected CMP lacked an explicit layer-1 reject/essential-only button (`264` of `844`; always `0` when `cmp_detected = 0`) |
+| 14 | `broken_consent_after_accept_verified` | binary | `0`, `1` | `1` for the `18` forensically verified sites losing measurement after an explicit accept click (`11` false positives excluded) |
+| 15 | `cold_tier_exclusive` | string | `tier1_tracking`, `tier2_denied_ping_only`, `tier3_loader_only`, `none` | Mutually exclusive highest cold-load tier before interaction (sums to `100%`) |
+| 16 | `cold_tier1` | binary | `0`, `1` | `1` if Tier 1 pre-consent tracking cookies or unguarded marketing/session beacons fired (`n = 325`) |
+| 17 | `cold_tracking_cookies` | binary | `0`, `1` | `1` if known tracking cookies (`_ga`, `_fbp`, `_gcl_au`, `_clck`, etc.) were set before consent (`n = 225`) |
+| 18 | `cold_denied_ping_any` | binary | `0`, `1` | Marginal flag: `1` if any cookieless Consent Mode denied ping fired on cold load (`n = 288`, includes `107` overlaps with Tier 1) |
+| 19 | `cold_loader_any` | binary | `0`, `1` | Marginal flag: `1` if any third-party marketing `.js` loader fired on cold load (`n = 177`) |
+| 20 | `sgtm_classification` | string | `no_sgtm_detected`, `same_origin_proxy_or_gtg`, `subdomain_ip_match`, `subdomain_ip_mismatch_7d_cap` | Server-side tracking / DNS IP-prefix classification using WebKit prefix lengths. A mismatch does not establish a cookie lifetime |
+| 21 | `enhanced_conversions_detected` | binary | `0`, `1` | `1` if client-visible Google Enhanced Conversions signals were detected on the homepage (`n = 244`, lower bound) |
+| 22 | `gclid_genuine_redirect_loss` | binary | `0`, `1` | `1` for the `42` verified sites stripping `?gclid=` via HTTP redirect or client-side JS (`0` includes `926` preserved + `4` test HTTP/WAF errors) |
+| 23 | `tag_provider_count` | integer | `0`–`11` | Distinct detected marketing/analytics vendors firing on the homepage (median `2`, `128` sites at `0`) |
+| 24 | `mobile_banner_visible` | binary | `0`, `1` | `1` if a mobile consent banner was automatically detected as visible at `390×844` px (`n = 685`) |
+| 25 | `mobile_banner_coverage_pct` | float | `0.0`–`100.0` | Raw mobile consent banner rectangle area as % of `390×844` px viewport, excluding backdrop dimming (median `67.9%` on `mobile_banner_visible = 1`, `n = 685`) |
+| 26 | `mobile_effective_block_pct` | float | `0.0`–`100.0` | Effective mobile viewport occlusion % at `390×844` px (`100.0` whenever an interaction-blocking full-screen backdrop is present; median `100.0%` on `mobile_banner_visible = 1`; used in `pillar_3_mobile_score`) |
+| 27 | `mobile_h1_occluded` | binary | `0`, `1` | Combined mobile flag. 451 full-screen backdrops plus 55 other detected heading obstructions give 506 sites. In 217 backdrop cases the detector found no H1 in view. This field alone cannot isolate those cases. |
+| 28 | `crux_mobile_lcp_class` | string | `good_le_2500`, `ni_2501_4000`, `poor_gt_4000` (140 empty) | Coarsened origin-level 28-day Google CrUX Mobile LCP p75 class (`n = 832`; `good_le_2500` = `84.0%`) |
+| 29 | `crux_mobile_inp_band` | string | `le_100`, `101_150`, `151_200`, `201_300`, `301_500`, `gt_500` (166 empty) | Coarsened origin-level 28-day Google CrUX Mobile INP p75 band in ms (`n = 806`; `<= 200 ms` = `81.0%`) |
+| 30 | `crux_mobile_ttfb_class` | string | `good_le_800`, `ni_801_1800`, `poor_gt_1800` (149 empty) | Coarsened origin-level 28-day Google CrUX Mobile TTFB p75 class (`n = 823`; `> 800 ms` = `43.9%`; includes redirects + connection setup + server time) |
+| 31 | `llms_txt_present` | binary | `0`, `1` | `1` if a valid text/Markdown `/llms.txt` responded (`n = 354`, excluding `30` HTML soft 404s) |
+| 32 | `llms_txt_origin` | string | `shopify_agent_instructions`, `seo_plugin_generated`, `custom_or_other`, `none` | Detected origin of `/llms.txt` (`119` Shopify default, `27` SEO plugin, `208` custom/other) |
+| 33 | `gptbot_robots_blocked` | binary | `0`, `1` | `1` if `GPTBot` is disallowed for `/` in `robots.txt` (`n = 44`) |
+| 34 | `claudebot_robots_blocked` | binary | `0`, `1` | `1` if `ClaudeBot` is disallowed for `/` in `robots.txt` (`n = 45`) |
+| 35 | `oai_searchbot_robots_blocked` | binary | `0`, `1` | `1` if `OAI-SearchBot` is disallowed for `/` in `robots.txt` (`n = 5`) |
+| 36 | `raw_html_h1_missing` | binary | `0`, `1` | `1` if no `<h1>` element was present in raw server HTML before JavaScript execution (`n = 257`) |
+| 37 | `risk_count_5_core` | integer | `0`–`4` (max 5) | Sum of 5 core study flags (`cold_tier1`, `first_layer_reject_missing`, sGTM IP mismatch, `gclid_genuine_redirect_loss`, `mobile_h1_occluded`) |
+| 38 | `risk_count_4_no_h1` | integer | `0`–`3` (max 4) | Sum of the 4 tracking/consent/redirect core flags excluding `mobile_h1_occluded` |
+| 39 | `selfcheck_risk_count_5` | integer | `0`–`5` | Sum of 5 interactive self-check flags (swaps GCLID loss for `tag_provider_count >= 5`) |
+| 40 | `pillar_1_tracking_score` | float | `0.0`–`100.0` | Implemented Pillar 1 Tracking Architecture score (Section 3) |
+| 41 | `pillar_2_consent_score` | float | `0.0`–`100.0` | Implemented Pillar 2 Consent Hygiene score (Section 3) |
+| 42 | `pillar_3_mobile_score` | float | `0.0`–`100.0` | Implemented Pillar 3 Mobile Landing Hygiene score (Section 3) |
+| 43 | `pillar_4_ai_score` | float | `0.0`–`100.0` | Implemented Pillar 4 AI Accessibility & Raw HTML score (Section 3) |
+
+### Industry Code Translation (`industry` column)
+
+| CSV code (German) | Segment | English label |
+|---|---|---|
+| `b2b_saas` | `b2b_anfrage` (B2B) | B2B SaaS & Software |
+| `buero_objekt_werbetechnik` | `b2b_anfrage` (B2B) | Office, Interiors & Signage |
+| `industrie_fertigung` | `b2b_anfrage` (B2B) | Industrial & Manufacturing |
+| `it_systemhaus_cyber` | `b2b_anfrage` (B2B) | IT Services & Cybersecurity |
+| `logistik_foerdertechnik` | `b2b_anfrage` (B2B) | Logistics & Material Handling |
+| `kaffee_wein_feinkost` | `ecommerce` (E-Commerce) | Coffee, Wine & Gourmet Food |
+| `mode_schuhe` | `ecommerce` (E-Commerce) | Fashion & Footwear |
+| `moebel_wohnen` | `ecommerce` (E-Commerce) | Furniture & Home |
+| `supplements_health` | `ecommerce` (E-Commerce) | Supplements & Health |
+| `tierbedarf_futter` | `ecommerce` (E-Commerce) | Pet Supplies & Food |
